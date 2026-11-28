@@ -1,0 +1,1787 @@
+  {
+    "Id": "mvufdr1ik7duyih1m80",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Fleet Management",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Keep the master list of lorry types the business can dispatch: cargo dimensions, payload, how many are available and what a trip costs. Every load plan chooses lorries from this fleet.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1jyishzk45oge",
+    "ParentId": "mvufdr1ik7duyih1m80",
+    "Name": "Maintain Lorry Types",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Record each lorry type once (e.g. Tata Ace, Tata 407, Eicher 14 ft) in the Lorries master. Today lorry types are created by loading sample data or a script and read by planning; there is no edit screen yet.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1ks5bpl1zlhb6",
+    "ParentId": "mvufdr1jyishzk45oge",
+    "Name": "UNIQUE: Lorry type Name must be unique in the fleet",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1ln2o0mkvhyjk",
+    "ParentId": "mvufdr1jyishzk45oge",
+    "Name": "REQUIRED: Lorry type needs Name, Length, Width, Height and Max Payload",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1mg68vu4fdo3m",
+    "ParentId": "mvufdr1jyishzk45oge",
+    "Name": "RULE: A retired lorry type (inactive) is kept for history and no longer offered for planning",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1njf2fog6k1xp",
+    "ParentId": "mvufdr1ik7duyih1m80",
+    "Name": "Define Lorry Dimensions and Payload",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Capture the inside cargo space (length from the front wall to the rear door, width, height in cm) and the maximum cargo weight (kg). These bound every package placement.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1oahx4wjclv6k",
+    "ParentId": "mvufdr1njf2fog6k1xp",
+    "Name": "VALIDATION: Length, Width, Height and Max Payload must be greater than 0",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1pajlcgog3k2z",
+    "ParentId": "mvufdr1njf2fog6k1xp",
+    "Name": "CALCULATE: Cargo volume = Length x Width x Height",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1qkzs9x5rvjtd",
+    "ParentId": "mvufdr1ik7duyih1m80",
+    "Name": "Define Lorry Availability and Trip Cost",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Record how many lorries of a type can be dispatched and what one trip costs. Planning minimises total trip cost.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1rgfmd41m97hj",
+    "ParentId": "mvufdr1qkzs9x5rvjtd",
+    "Name": "RULE: Available Count empty = unlimited; otherwise at most that many trips of the type across ALL routes",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-06]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1sge9dlzbcatw",
+    "ParentId": "mvufdr1qkzs9x5rvjtd",
+    "Name": "VALIDATION: Cost Per Trip and Cost Per Km must be 0 or more",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-07]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1t1u6bni31m47",
+    "ParentId": "mvufdr1qkzs9x5rvjtd",
+    "Name": "CALCULATE: Trip cost = Cost Per Trip + Cost Per Km x route Distance (km)",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[FL-08]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1u417ru93zuyq",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Route and Distributor Management",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Keep the delivery routes, their ordered stops and the distributors they serve.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1vlxzshasdnbt",
+    "ParentId": "mvufdr1u417ru93zuyq",
+    "Name": "Maintain Routes",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Record each delivery route: its code, the warehouse PIN code it starts from and its distance, which drives the per-km part of the trip cost.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1wblzm66b1xfc",
+    "ParentId": "mvufdr1vlxzshasdnbt",
+    "Name": "UNIQUE: Route code must be unique",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1xllf8exf3pv7",
+    "ParentId": "mvufdr1vlxzshasdnbt",
+    "Name": "VALIDATION: Route distance (km) must be 0 or more; use the round trip if the return leg is paid",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1y4i227sxatjq",
+    "ParentId": "mvufdr1vlxzshasdnbt",
+    "Name": "RULE: A route has ONE warehouse PIN code and ONE distance; every stop row of the route must agree",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr1zv2grdjjahnu",
+    "ParentId": "mvufdr1u417ru93zuyq",
+    "Name": "Define Delivery Stops",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Record the ordered drops of a route: stop order, PIN code and area. Stop 1 is delivered first.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr20wjnjtac2ka7",
+    "ParentId": "mvufdr1zv2grdjjahnu",
+    "Name": "VALIDATION: Stop Order must be a whole number of at least 1",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr21xk0mtlxrz9c",
+    "ParentId": "mvufdr1zv2grdjjahnu",
+    "Name": "UNIQUE: Stop Order must be unique within its route",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr22rlj1c35mmtm",
+    "ParentId": "mvufdr1zv2grdjjahnu",
+    "Name": "RULE: Stop 1 is delivered first; the last stop is delivered last",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RT-06]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr23g6fjxr6dwcs",
+    "ParentId": "mvufdr1u417ru93zuyq",
+    "Name": "Maintain Distributors",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Record the distributors (customers) that deliveries go to: code, name, address and PIN code.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr241pi2zgaz4hu",
+    "ParentId": "mvufdr23g6fjxr6dwcs",
+    "Name": "UNIQUE: Distributor Code must be unique",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[DS-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr25wr00lhmq71d",
+    "ParentId": "mvufdr23g6fjxr6dwcs",
+    "Name": "REQUIRED: Code, Name, Address and Pincode are all mandatory and may not be blank",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[DS-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr26pgn8p71h3af",
+    "ParentId": "mvufdr23g6fjxr6dwcs",
+    "Name": "RULE: A distributor is served at the delivery stop with the same PIN code (matched by PIN code, not linked directly)",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[DS-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr27rqqw4bslube",
+    "ParentId": "mvufdr1u417ru93zuyq",
+    "Name": "Calculate Distributor Distances",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Calculate the road distance (km) and driving time (minutes) from a warehouse PIN code to each distributor, using an external mapping service (Google Maps). INACTIVE in the current application: the screen and request exist, the server-side service is switched off.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr28yrkxdytjg7d",
+    "ParentId": "mvufdr27rqqw4bslube",
+    "Name": "Distributor Distance Request",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Input of a distance calculation: the origin and the distributors to measure.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr295024z8rz2sd",
+    "ParentId": "mvufdr28yrkxdytjg7d",
+    "Name": "OriginPinCode",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Warehouse PIN code the distances are measured from.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2adj77xor1hcx",
+    "ParentId": "mvufdr27rqqw4bslube",
+    "Name": "Distributor Distance",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Result per distributor of a distance calculation.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2bcthe8xuj9cm",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "DistributorCode",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Distributor measured (refers to Distributors.Code).",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2c2eu3h4dornn",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "DistributorName",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [],
+    "Description": "Name of the distributor.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2dfsbqpqt3334",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "Pincode",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [],
+    "Description": "PIN code of the distributor.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2edja70u5m7pi",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "DistanceKm",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Road distance from the origin, km.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2fy5k9ao4r2qc",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "DurationMinutes",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Driving time from the origin, minutes.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2gfpqw9hptbjt",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "Success",
+    "PayanarssTypeId": "100000000000000000000000000000009",
+    "Attributes": [],
+    "Description": "False when the service could not measure this distributor.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2hd3j0uzqh6ph",
+    "ParentId": "mvufdr2adj77xor1hcx",
+    "Name": "Error",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [],
+    "Description": "Why the measurement failed.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2i1xuiu9stm7f",
+    "ParentId": "mvufdr27rqqw4bslube",
+    "Name": "WORKFLOW: Origin PIN code + list of distributors -> distance and duration per distributor",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[DS-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2jz1babl8rjci",
+    "ParentId": "mvufdr27rqqw4bslube",
+    "Name": "VALIDATION: An origin PIN code and at least one distributor are required",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[DS-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2k716c053w0sf",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Item Management",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Keep the item master: what each item type IS (size, weight, handling) independent of any delivery.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2ljd2dg0jdd4d",
+    "ParentId": "mvufdr2k716c053w0sf",
+    "Name": "Maintain Item Master",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Record each item type (e.g. RICE25 Rice bag 25 kg, TV43 LED TV 43\") in the Items master.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2m5on6a9qs977",
+    "ParentId": "mvufdr2ljd2dg0jdd4d",
+    "Name": "UNIQUE: Item Code must be unique",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2ngrqhc9mzp9q",
+    "ParentId": "mvufdr2ljd2dg0jdd4d",
+    "Name": "VALIDATION: Length, Width and Height must be greater than 0; Weight must be 0 or more",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2o694dqqdie2q",
+    "ParentId": "mvufdr2k716c053w0sf",
+    "Name": "Define Item Handling Rules",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Record how an item type may be handled when loaded: turning, fragility, keep upright, stacking and crush limits.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2pixkenhknppx",
+    "ParentId": "mvufdr2o694dqqdie2q",
+    "Name": "RULE: A fragile item carries nothing on top and stays upright",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2q4uqcvlqdaz1",
+    "ParentId": "mvufdr2o694dqqdie2q",
+    "Name": "RULE: A keep-upright item may only be turned around its vertical axis",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2rl57jvzie6g8",
+    "ParentId": "mvufdr2o694dqqdie2q",
+    "Name": "VALIDATION: Max Stack (highest tier, 1 = floor) must be at least 1; empty = no limit",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2sgf9qnx7jfi1",
+    "ParentId": "mvufdr2o694dqqdie2q",
+    "Name": "VALIDATION: Max Load On Top (kg) must be 0 or more; empty = unlimited",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-06]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2tavcwljg8v5f",
+    "ParentId": "mvufdr2o694dqqdie2q",
+    "Name": "CALCULATE: Item volume = Length x Width x Height",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IT-07]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2uq4ar9wlbzmh",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Invoice Management",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Capture what has to be delivered: invoice lines saying which packages go to which stop of which route, and how many. Today invoices arrive in an Excel workbook (sheets Lorries, Routes, Invoice) and are not stored.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2vvqhicwpmub3",
+    "ParentId": "mvufdr2uq4ar9wlbzmh",
+    "Name": "Invoice",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "One invoice line: a package (or identical packages) for one stop of one route.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2wr6oyxws7p38",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "PackageId",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Package / SKU id of the line. With Quantity > 1 the packages become <Id>-1, <Id>-2 ...",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2xcpxpo9fry8t",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "RouteId",
+    "PayanarssTypeId": "100000000000000000000000000000006",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Route the line is delivered on (refers to Routes).",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2y9sdwgwm03gx",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "StopOrder",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Stop of that route it is delivered to.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr2z7yypfh9tsf1",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Length",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Length of ONE package, cm.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr30dag87p57xec",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Width",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Width of ONE package, cm.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr313k1vtryxgx1",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Height",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Height of ONE package, cm.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr32mh474ye72wj",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Weight",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [
+      "100000000000000000000000000000012"
+    ],
+    "Description": "Weight of ONE package, kg.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr33rmswwv5u054",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Quantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Number of identical packages; empty = 1.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr34kpp31qap7k1",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "CanRotate",
+    "PayanarssTypeId": "100000000000000000000000000000009",
+    "Attributes": [],
+    "Description": "May the package be turned; empty = yes.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr35j61ahnsyeic",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "Fragile",
+    "PayanarssTypeId": "100000000000000000000000000000009",
+    "Attributes": [],
+    "Description": "Nothing may be placed on top; empty = no.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr36v10qwczsarz",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "KeepUpright",
+    "PayanarssTypeId": "100000000000000000000000000000009",
+    "Attributes": [],
+    "Description": "Only turned around the vertical axis; empty = no.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr37elfx1esl7dv",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "MaxStack",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Highest tier it may sit on (1 = floor); empty = no limit.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr38bsyqsevbqay",
+    "ParentId": "mvufdr2vvqhicwpmub3",
+    "Name": "MaxLoadOnTop",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Maximum weight resting on it, kg; empty = unlimited.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3926xwilxg82o",
+    "ParentId": "mvufdr2uq4ar9wlbzmh",
+    "Name": "Download Invoice Template",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Provide a ready-to-fill workbook with the sheets Lorries, Routes, Invoice and Instructions, filled with sample data so it can be uploaded as it is.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3ao6vgeodey3f",
+    "ParentId": "mvufdr3926xwilxg82o",
+    "Name": "WORKFLOW: The template contains the sample lorries, routes and invoice lines plus an Instructions sheet explaining every column",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3bchrvem189dp",
+    "ParentId": "mvufdr2uq4ar9wlbzmh",
+    "Name": "Import Invoice Workbook",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Read an uploaded workbook, check every sheet, row and column, and accept it only when it has no problems.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3co6j86s9s5p3",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: The workbook needs the sheets Lorries, Routes and Invoice (an older sheet named Items is accepted as Invoice)",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3dro3hakmgmzx",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: Every problem is reported with its sheet, row and column; the first 50 are listed, then the number of the rest",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3elt7zqfyccg0",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: Route Id and Stop Order of an invoice line must exist on the Routes sheet",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3f37f2x7g9cob",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: Quantity must be a whole number from 1 to 10000; empty = 1",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3gdemkqric97p",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "RULE: An invoice line with Quantity n becomes n packages <Id>-1 ... <Id>-n",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-06]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3hu6r85m8u2o8",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "UNIQUE: Package ids must be unique within a route after Quantity is expanded",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-07]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3im1iuivvvykp",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: Cells with an Excel error or a formula without a saved result are rejected",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-08]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3j3awvyil7od3",
+    "ParentId": "mvufdr3bchrvem189dp",
+    "Name": "VALIDATION: Only .xlsx workbooks up to 10 MB are accepted",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-09]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3k2b7whe4d5v7",
+    "ParentId": "mvufdr2uq4ar9wlbzmh",
+    "Name": "Review Workbook",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Show the imported workbook sheet by sheet (Lorries, Routes, Invoice, Instructions) exactly as entered, with the Excel row numbers used in the problem messages.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3l9wci9m5z6tv",
+    "ParentId": "mvufdr3k2b7whe4d5v7",
+    "Name": "RULE: Rows are shown as entered (Quantity not yet expanded) with their Excel row numbers",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[IN-10]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3mlut3hsxdcv1",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Load Planning",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019"
+    ],
+    "Description": "Decide which lorries each route needs at the lowest total cost, and where every package goes inside each lorry so that it can be loaded safely and unloaded stop by stop.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3ndlb2fznb4gv",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Configure Loading Rules",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Set the physical loading policy: rotation, stacking, support, delivery order and centre-of-gravity limits.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3o7m4bu5a5vrq",
+    "ParentId": "mvufdr3ndlb2fznb4gv",
+    "Name": "RULE: Defaults - rotation allowed, no stack limit, at least 75 % of a package base supported, delivery order enforced, strict stop order",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3pc3433c69ue5",
+    "ParentId": "mvufdr3ndlb2fznb4gv",
+    "Name": "RULE: Centre-of-gravity limits (placeholders until axle data is available): sideways within 10 % of width, along the lorry at most 60 % of length from the front, height at most 60 % of cargo height",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3qf3lwvkw9atw",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Configure Fleet Planning Options",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Set how hard the planner searches and how it breaks ties between equally cheap plans.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3rvfsx31d9u8r",
+    "ParentId": "mvufdr3qf3lwvkw9atw",
+    "Name": "RULE: Objective - lowest total trip cost first; on equal cost prefer most lorries (or fewest, if chosen)",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3szlsz3n70u0n",
+    "ParentId": "mvufdr3qf3lwvkw9atw",
+    "Name": "RULE: Search effort is bounded by attempts per lorry, time per lorry, combinations and time per route",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-04]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3tq1l1aibdiud",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Prepare Packages",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Turn invoice lines into packages ready to plan and set aside those that can never be loaded.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3uchmi3t5sy8m",
+    "ParentId": "mvufdr3tq1l1aibdiud",
+    "Name": "VALIDATION: A package with a dimension not above 0 or a negative weight is not loaded (\"Invalid dimensions or weight\")",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3vosh1bv5kb9v",
+    "ParentId": "mvufdr3tq1l1aibdiud",
+    "Name": "RULE: A package may be turned only when the item allows it AND the loading rules allow rotation",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-06]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3wn3y7c0yhhpl",
+    "ParentId": "mvufdr3tq1l1aibdiud",
+    "Name": "VALIDATION: A package that fits no lorry type in any permitted orientation, or is heavier than every lorry, is unassignable",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-07]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3xfrvsh8an44g",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Select Lorries for Routes",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Choose the lorry combination for each route with the lowest total trip cost that really carries every package.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3yv9t1jey4w30",
+    "ParentId": "mvufdr3xfrvsh8an44g",
+    "Name": "CALCULATE: Lower bound of lorries = the larger of total volume / largest lorry volume and total weight / largest payload, rounded up",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-08]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr3zkyvjn3ce16z",
+    "ParentId": "mvufdr3xfrvsh8an44g",
+    "Name": "WORKFLOW: Build a quick plan first (cost ceiling and fallback), then test cheaper lorry combinations, cheapest first; the first one that really packs everything wins",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-09]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr40wg26myj3cqd",
+    "ParentId": "mvufdr3xfrvsh8an44g",
+    "Name": "RULE: Routes share the fleet in the order given; a route can only use lorries still available",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-10]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr41noscn1wwpfo",
+    "ParentId": "mvufdr3xfrvsh8an44g",
+    "Name": "ALERT: Packages the available fleet cannot carry are reported as unserved with the reason, and cost optimisation is skipped",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[ALERT-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr42gku1o7gwatj",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Calculate Package Placement",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Place every package in a lorry (3D position and orientation) so that the load is physically sound and as tight as possible.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr43i5bplpwja23",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "VALIDATION: Packages may not overlap and must fit inside the cargo space",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-11]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr445d8vr9qfpm6",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "VALIDATION: Above the floor at least the minimum support share of a package base must rest on packages below",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-12]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr45paopzj1b24r",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "VALIDATION: Every package underneath (and below it) must accept its share of the weight within its Max Load On Top; fragile packages carry nothing",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-13]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr46rc2wj8omxr1",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "VALIDATION: A package may not sit above the stack limit or its own Max Stack tier",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-14]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr47xulldvvqtx4",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "VALIDATION: Total loaded weight may not exceed the lorry payload",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-15]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr48lx6x123aqv8",
+    "ParentId": "mvufdr42gku1o7gwatj",
+    "Name": "RULE: Many packing strategies are tried (orderings, wall-first or floor-first, balance); the best loaded volume with the least centre-of-gravity violation wins",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-16]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr493nwwj6b1d22",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Enforce Delivery Order",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Arrange each lorry so that every stop can be unloaded at the rear door without moving packages for later stops.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4al1pua2jnsy7",
+    "ParentId": "mvufdr493nwwj6b1d22",
+    "Name": "RULE: Strict stop order - every stop gets its own slice of the lorry: the last stop at the front wall, stop 1 nearest the rear door",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-17]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4byjpb9xg3f5e",
+    "ParentId": "mvufdr493nwwj6b1d22",
+    "Name": "RULE: Relaxed stop order - stops may share space, but a package for a later stop never blocks a package for an earlier stop",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-18]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4cfgjit5ifenv",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Calculate Centre of Gravity",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Calculate where the weight of each load sits and check it against the limits.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4d9nfihoya1lz",
+    "ParentId": "mvufdr4cfgjit5ifenv",
+    "Name": "CALCULATE: Centre of gravity = weight-weighted average of the package centres",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-19]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4em80d2mfp5lo",
+    "ParentId": "mvufdr4cfgjit5ifenv",
+    "Name": "ALERT: A load whose centre of gravity is outside the limits is flagged for review",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[ALERT-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4fv4ey16j2z4k",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Calculate Loading Efficiency",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Calculate how well each lorry is used: share of cargo volume and of payload.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4gy2moxosky6d",
+    "ParentId": "mvufdr4fv4ey16j2z4k",
+    "Name": "CALCULATE: Volume utilisation % = loaded volume / cargo volume x 100; weight utilisation % = loaded weight / payload x 100",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-20]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4hysz5h6b456q",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Generate Loading Sequence",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Tell the loaders in which order to load the packages.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4if0gexwfi7ts",
+    "ParentId": "mvufdr4hysz5h6b456q",
+    "Name": "RULE: Load stop by stop - the highest stop number first - and within a stop front to back, bottom to top, left to right",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-21]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4jhd0wyl7jb0r",
+    "ParentId": "mvufdr4hysz5h6b456q",
+    "Name": "RULE: A package is loaded before every package that would block it",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-22]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4kisu356fp0df",
+    "ParentId": "mvufdr4hysz5h6b456q",
+    "Name": "ALERT: If no valid sequence exists, the sequence is marked approximate",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[ALERT-03]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4lsx6q72k71kj",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Generate Load Plan",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019",
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Produce the plan: lorries per route with their cost, the arrangement and sequence of every lorry, and every package that could not be loaded.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4mqa7emb280vy",
+    "ParentId": "mvufdr4lsx6q72k71kj",
+    "Name": "RULE: The plan lists per route its trips (lorry type, cost, packages, utilisation, centre of gravity) and per trip every package position and load order",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-23]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4n0eyxvp8n11v",
+    "ParentId": "mvufdr4lsx6q72k71kj",
+    "Name": "RULE: The fleet still available after planning is reported per lorry type",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[LP-24]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4o871ohdr5nu6",
+    "ParentId": "mvufdr3mlut3hsxdcv1",
+    "Name": "Load Planning Calculations",
+    "PayanarssTypeId": "100000000000000000050000000000005",
+    "Attributes": [],
+    "Description": "Business formulas of load planning, written over the fields of Lorries, Routes, Items, LoadingResult and CenterOfGravity.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4pl81dg4cqjfj",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "100",
+    "PayanarssTypeId": "111000000000000000000000000000000",
+    "Attributes": [],
+    "Description": "Percent factor.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4q9fnl1474jqh",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "2",
+    "PayanarssTypeId": "111000000000000000000000000000000",
+    "Attributes": [],
+    "Description": "Half of a width.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "TripCost",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Cost of one trip of a lorry type on a route = Cost Per Trip + Cost Per Km x Distance (km). [FL-08]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss01",
+    "ParentId": "mvufdr4rv2notnxoyss",
+    "PayanarssTypeId": "100000000000000000030000000000002",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss02",
+    "ParentId": "mvufdr4rv2notnxoyss01",
+    "PayanarssTypeId": "mv0tlpg2ycyxl1lpjog",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss03",
+    "ParentId": "mvufdr4rv2notnxoyss01",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss04",
+    "ParentId": "mvufdr4rv2notnxoyss03",
+    "PayanarssTypeId": "mv0tlpkzmpn8jprre8q",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4rv2notnxoyss05",
+    "ParentId": "mvufdr4rv2notnxoyss03",
+    "PayanarssTypeId": "mv0tlpw9a4m7d5z2k6f",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "LorryCargoVolume",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Cargo volume of a lorry type = Length x Width x Height. [FL-05]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r01",
+    "ParentId": "mvufdr4sv4zmd66hl5r",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r02",
+    "ParentId": "mvufdr4sv4zmd66hl5r01",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r03",
+    "ParentId": "mvufdr4sv4zmd66hl5r02",
+    "PayanarssTypeId": "mv0tlpq4h8z1c6w3n9t",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r04",
+    "ParentId": "mvufdr4sv4zmd66hl5r02",
+    "PayanarssTypeId": "mv0tlpr7j2d5v9b1k4x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4sv4zmd66hl5r05",
+    "ParentId": "mvufdr4sv4zmd66hl5r01",
+    "PayanarssTypeId": "mv0tlps3m6f8y2p0e7u",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "ItemVolume",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Volume of one item = Length x Width x Height. [IT-07]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny01",
+    "ParentId": "mvufdr4t7vvl5h9tpny",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny02",
+    "ParentId": "mvufdr4t7vvl5h9tpny01",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny03",
+    "ParentId": "mvufdr4t7vvl5h9tpny02",
+    "PayanarssTypeId": "mvdykqc4p9v1k6z8e2t",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny04",
+    "ParentId": "mvufdr4t7vvl5h9tpny02",
+    "PayanarssTypeId": "mvdykqd7m3w5c2h9r4q",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4t7vvl5h9tpny05",
+    "ParentId": "mvufdr4t7vvl5h9tpny01",
+    "PayanarssTypeId": "mvdykqe1s6b8j4k7n3x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "VolumeUtilizationPercent",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Share of the cargo volume used = (cargo volume - unused volume) / cargo volume x 100. [LP-20]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l01",
+    "ParentId": "mvufdr4u9fm073d1f1l",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l02",
+    "ParentId": "mvufdr4u9fm073d1f1l01",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l03",
+    "ParentId": "mvufdr4u9fm073d1f1l02",
+    "PayanarssTypeId": "100000000000000000030000000000003",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l04",
+    "ParentId": "mvufdr4u9fm073d1f1l03",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l05",
+    "ParentId": "mvufdr4u9fm073d1f1l04",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l06",
+    "ParentId": "mvufdr4u9fm073d1f1l05",
+    "PayanarssTypeId": "mv0tlpq4h8z1c6w3n9t",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l07",
+    "ParentId": "mvufdr4u9fm073d1f1l05",
+    "PayanarssTypeId": "mv0tlpr7j2d5v9b1k4x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l08",
+    "ParentId": "mvufdr4u9fm073d1f1l04",
+    "PayanarssTypeId": "mv0tlps3m6f8y2p0e7u",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l09",
+    "ParentId": "mvufdr4u9fm073d1f1l03",
+    "PayanarssTypeId": "mv0tlpytlkk3rb0pfl6",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l10",
+    "ParentId": "mvufdr4u9fm073d1f1l02",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l11",
+    "ParentId": "mvufdr4u9fm073d1f1l10",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l12",
+    "ParentId": "mvufdr4u9fm073d1f1l11",
+    "PayanarssTypeId": "mv0tlpq4h8z1c6w3n9t",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l13",
+    "ParentId": "mvufdr4u9fm073d1f1l11",
+    "PayanarssTypeId": "mv0tlpr7j2d5v9b1k4x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l14",
+    "ParentId": "mvufdr4u9fm073d1f1l10",
+    "PayanarssTypeId": "mv0tlps3m6f8y2p0e7u",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4u9fm073d1f1l15",
+    "ParentId": "mvufdr4u9fm073d1f1l01",
+    "PayanarssTypeId": "mvufdr4pl81dg4cqjfj",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "WeightUtilizationPercent",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Share of the payload used = loaded weight / payload x 100. [LP-20]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f01",
+    "ParentId": "mvufdr4v7ezyf47f21f",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f02",
+    "ParentId": "mvufdr4v7ezyf47f21f01",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f03",
+    "ParentId": "mvufdr4v7ezyf47f21f02",
+    "PayanarssTypeId": "mv0tlpya3ven7suuv9c",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f04",
+    "ParentId": "mvufdr4v7ezyf47f21f02",
+    "PayanarssTypeId": "mv0tlpt9c1g4a7l5h2z",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4v7ezyf47f21f05",
+    "ParentId": "mvufdr4v7ezyf47f21f01",
+    "PayanarssTypeId": "mvufdr4pl81dg4cqjfj",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "LateralOffsetPercent",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Sideways centre-of-gravity offset = (CoG Y - Width / 2) / Width x 100; negative = left of the centre line. [LP-19]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d01",
+    "ParentId": "mvufdr4wyz74zo2jq9d",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d02",
+    "ParentId": "mvufdr4wyz74zo2jq9d01",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d03",
+    "ParentId": "mvufdr4wyz74zo2jq9d02",
+    "PayanarssTypeId": "100000000000000000030000000000003",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d04",
+    "ParentId": "mvufdr4wyz74zo2jq9d03",
+    "PayanarssTypeId": "mv0tlpzc11os4evgjj3",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d05",
+    "ParentId": "mvufdr4wyz74zo2jq9d03",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d06",
+    "ParentId": "mvufdr4wyz74zo2jq9d05",
+    "PayanarssTypeId": "mv0tlpr7j2d5v9b1k4x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d07",
+    "ParentId": "mvufdr4wyz74zo2jq9d05",
+    "PayanarssTypeId": "mvufdr4q9fnl1474jqh",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d08",
+    "ParentId": "mvufdr4wyz74zo2jq9d02",
+    "PayanarssTypeId": "mv0tlpr7j2d5v9b1k4x",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4wyz74zo2jq9d09",
+    "ParentId": "mvufdr4wyz74zo2jq9d01",
+    "PayanarssTypeId": "mvufdr4pl81dg4cqjfj",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "LongitudinalPercent",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Centre of gravity along the lorry = CoG X / Length x 100, from the front wall. [LP-19]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg01",
+    "ParentId": "mvufdr4x9iu0xnkbnzg",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg02",
+    "ParentId": "mvufdr4x9iu0xnkbnzg01",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg03",
+    "ParentId": "mvufdr4x9iu0xnkbnzg02",
+    "PayanarssTypeId": "mv0tlpi1as61x476fjo",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg04",
+    "ParentId": "mvufdr4x9iu0xnkbnzg02",
+    "PayanarssTypeId": "mv0tlpq4h8z1c6w3n9t",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4x9iu0xnkbnzg05",
+    "ParentId": "mvufdr4x9iu0xnkbnzg01",
+    "PayanarssTypeId": "mvufdr4pl81dg4cqjfj",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp",
+    "ParentId": "mvufdr4o871ohdr5nu6",
+    "Name": "HeightPercent",
+    "PayanarssTypeId": "1000000000000000000410000000000000",
+    "Attributes": [],
+    "Description": "Centre-of-gravity height = CoG Z / Height x 100. [LP-19]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp01",
+    "ParentId": "mvufdr4ylm63v48ulyp",
+    "PayanarssTypeId": "100000000000000000030000000000004",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp02",
+    "ParentId": "mvufdr4ylm63v48ulyp01",
+    "PayanarssTypeId": "100000000000000000030000000000005",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp03",
+    "ParentId": "mvufdr4ylm63v48ulyp02",
+    "PayanarssTypeId": "mv0tlpfics1fkao884w",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp04",
+    "ParentId": "mvufdr4ylm63v48ulyp02",
+    "PayanarssTypeId": "mv0tlps3m6f8y2p0e7u",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4ylm63v48ulyp05",
+    "ParentId": "mvufdr4ylm63v48ulyp01",
+    "PayanarssTypeId": "mvufdr4pl81dg4cqjfj",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mvufdr4zyuvgbqhxtrm",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Load Plan Review",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Let planners and loaders inspect the plan before dispatch.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr50tbxlw91hg7q",
+    "ParentId": "mvufdr4zyuvgbqhxtrm",
+    "Name": "View Plan Summary",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Total lorries and total cost, lorries per route and per type, and the objective used.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr51ssz9a4nz8pg",
+    "ParentId": "mvufdr4zyuvgbqhxtrm",
+    "Name": "View Lorry Loading Arrangement",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Show one lorry in 3D with its packages coloured by delivery stop; replay the loading sequence step by step; see through the load; inspect a package (id, stop, size, weight, tier).",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr52d1trx8kq520",
+    "ParentId": "mvufdr51ssz9a4nz8pg",
+    "Name": "RULE: Packages are coloured by delivery stop and listed in loading order with their stop",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RV-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr535nym6pr8fvf",
+    "ParentId": "mvufdr4zyuvgbqhxtrm",
+    "Name": "Review Unloaded Packages and Warnings",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "List every package that could not be planned and why, and every warning (centre of gravity, search limits, approximate sequence).",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr549m9ofqsiti3",
+    "ParentId": "mvufdr535nym6pr8fvf",
+    "Name": "RULE: Unassignable (no lorry can ever carry it), unserved (fleet exhausted) and unloaded (did not fit) packages are reported separately, each with its reason",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[RV-02]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr55dfgbz26hnum",
+    "ParentId": "mur37gjqwxhj51a35un",
+    "Name": "Master Data Administration",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [],
+    "Description": "Look after the stored master data.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr56hnu51iqbdd4",
+    "ParentId": "mvufdr55dfgbz26hnum",
+    "Name": "Check Master Data Store",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000020"
+    ],
+    "Description": "Report whether the master data store is reachable, its version, and how many records each master holds.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr571m4i6dukkye",
+    "ParentId": "mvufdr55dfgbz26hnum",
+    "Name": "Load Sample Master Data",
+    "PayanarssTypeId": "10000000000000000000000000000000111",
+    "Attributes": [
+      "100000000000000000000000000000019"
+    ],
+    "Description": "Fill EMPTY masters (lorry types, routes with stops, item types, distributors) with the sample data; masters that already hold data are not touched.",
+    "requiredFlags": [],
+    "alwaysOn": true
+  },
+  {
+    "Id": "mvufdr58bzwunwwyrbt",
+    "ParentId": "mvufdr571m4i6dukkye",
+    "Name": "RULE: Sample data is only added to masters that are empty, so real data is never overwritten",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "[AD-01]",
+    "requiredFlags": [],
+    "alwaysOn": true
+  }
