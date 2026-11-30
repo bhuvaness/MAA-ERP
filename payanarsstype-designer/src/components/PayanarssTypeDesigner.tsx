@@ -50,13 +50,15 @@ export function PayanarssTypeDesigner() {
     }, [selectedParentId, getTypeById]);
 
     // Get children of current parent
-    const currentChildren = useMemo(() => {
-        if (!selectedParentId) {
-            // Root level: only show nodes with PayanarssTypeId === BusinessSolutions
-            return types.filter((t) => t.Id === t.ParentId && t.PayanarssTypeId === ROOT_TYPE_IDS.BUSINESS_SOLUTIONS);
-        }
-        return getChildren(selectedParentId);
-    }, [selectedParentId, types, getChildren]);
+// Get children of current parent
+const currentChildren = useMemo(() => {
+    if (!selectedParentId) {
+        // Root level: load ALL root types
+        return types.filter((t) => t.Id === t.ParentId);
+    }
+
+    return getChildren(selectedParentId);
+}, [selectedParentId, types, getChildren]);
 
     // Build breadcrumb path
     const breadcrumbPath = useMemo(() => {

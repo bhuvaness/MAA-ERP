@@ -1,0 +1,3674 @@
+[
+  {
+    "Id": "100000000000000000000000000000000",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "PayanarssType",
+    "PayanarssTypeId": "100000000000000000000000000000000",
+    "Attributes": [],
+    "Description": "Root of the reusable PayanarssType foundational type library."
+  },
+  {
+    "Id": "100000000000000000000000000000001",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ValueType",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Root category for scalar and structured runtime values."
+  },
+  {
+    "Id": "100000000000000000000000000000002",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "String",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Unicode text value."
+  },
+  {
+    "Id": "100000000000000000000000000000003",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Character",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Single character or code point."
+  },
+  {
+    "Id": "100000000000000000000000000000004",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Boolean",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "True or false value."
+  },
+  {
+    "Id": "100000000000000000000000000000005",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Integer",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Whole-number value."
+  },
+  {
+    "Id": "100000000000000000000000000000006",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Long",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Large-range whole-number value."
+  },
+  {
+    "Id": "100000000000000000000000000000007",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Decimal",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Fixed-precision decimal value; suitable for exact financial calculations."
+  },
+  {
+    "Id": "100000000000000000000000000000008",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Float",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Single-precision floating-point value."
+  },
+  {
+    "Id": "100000000000000000000000000000009",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Double",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Double-precision floating-point value."
+  },
+  {
+    "Id": "100000000000000000000000000000010",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Date",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Calendar date without a time component."
+  },
+  {
+    "Id": "100000000000000000000000000000011",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Time",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Time of day without a date component."
+  },
+  {
+    "Id": "100000000000000000000000000000012",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "DateTime",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Date and time value."
+  },
+  {
+    "Id": "100000000000000000000000000000013",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Duration",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Elapsed time interval."
+  },
+  {
+    "Id": "100000000000000000000000000000014",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Guid",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Globally unique identifier."
+  },
+  {
+    "Id": "100000000000000000000000000000015",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Binary",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Sequence of bytes."
+  },
+  {
+    "Id": "100000000000000000000000000000016",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Json",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "JSON object, array, or scalar value."
+  },
+  {
+    "Id": "100000000000000000000000000000017",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Object",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "General composite or runtime object."
+  },
+  {
+    "Id": "100000000000000000000000000000018",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Array",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Ordered collection of values."
+  },
+  {
+    "Id": "100000000000000000000000000000019",
+    "ParentId": "100000000000000000000000000000001",
+    "Name": "Null",
+    "PayanarssTypeId": "100000000000000000000000000000001",
+    "Attributes": [],
+    "Description": "Explicit absence of a value."
+  },
+  {
+    "Id": "100000000000000000000000000000020",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ConstantType",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "Root category for literal and named constant values."
+  },
+  {
+    "Id": "100000000000000000000000000000021",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "StringLiteral",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "Text literal enclosed in quotes."
+  },
+  {
+    "Id": "100000000000000000000000000000022",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "NumericLiteral",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "Integer or decimal numeric literal."
+  },
+  {
+    "Id": "100000000000000000000000000000023",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "BooleanLiteral",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "TRUE or FALSE literal."
+  },
+  {
+    "Id": "100000000000000000000000000000024",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "DateLiteral",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "Date literal."
+  },
+  {
+    "Id": "100000000000000000000000000000025",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "NullLiteral",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "NULL literal."
+  },
+  {
+    "Id": "100000000000000000000000000000026",
+    "ParentId": "100000000000000000000000000000020",
+    "Name": "NamedConstant",
+    "PayanarssTypeId": "100000000000000000000000000000020",
+    "Attributes": [],
+    "Description": "A symbolic name bound to an immutable value."
+  },
+  {
+    "Id": "100000000000000000000000000000027",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "TableType",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Root category for data structures and relational/query table constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000028",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "Entity",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Logical entity or record collection."
+  },
+  {
+    "Id": "100000000000000000000000000000029",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "PhysicalTable",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Persisted database table."
+  },
+  {
+    "Id": "100000000000000000000000000000030",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "View",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Read-only or derived query view."
+  },
+  {
+    "Id": "100000000000000000000000000000031",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "TemporaryTable",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Session- or operation-scoped table."
+  },
+  {
+    "Id": "100000000000000000000000000000032",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "VirtualTable",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Logical table not necessarily persisted."
+  },
+  {
+    "Id": "100000000000000000000000000000033",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "QueryResult",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Tabular result returned by a query."
+  },
+  {
+    "Id": "100000000000000000000000000000034",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "Collection",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "In-memory collection of records."
+  },
+  {
+    "Id": "100000000000000000000000000000035",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "InheritTableType",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Root category for table inheritance and composition."
+  },
+  {
+    "Id": "100000000000000000000000000000036",
+    "ParentId": "100000000000000000000000000000035",
+    "Name": "BaseTable",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Parent table whose structure may be inherited."
+  },
+  {
+    "Id": "100000000000000000000000000000037",
+    "ParentId": "100000000000000000000000000000035",
+    "Name": "DerivedTable",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Table that inherits or extends another table."
+  },
+  {
+    "Id": "100000000000000000000000000000038",
+    "ParentId": "100000000000000000000000000000035",
+    "Name": "LinkTable",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Associative table representing a relationship."
+  },
+  {
+    "Id": "100000000000000000000000000000039",
+    "ParentId": "100000000000000000000000000000035",
+    "Name": "EmbeddedTable",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Child table embedded in a parent structure."
+  },
+  {
+    "Id": "100000000000000000000000000000040",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "BusinessStructureType",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "Industry-neutral structural vocabulary for describing business concepts; contains no business-specific fields."
+  },
+  {
+    "Id": "100000000000000000000000000000041",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessUseCase",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A reusable definition of a business capability or user goal; actual use cases are separate instances."
+  },
+  {
+    "Id": "100000000000000000000000000000042",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessModules",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A logical grouping of related capabilities; actual modules are separate instances."
+  },
+  {
+    "Id": "100000000000000000000000000000043",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessSolution",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A solution-level grouping of modules and capabilities."
+  },
+  {
+    "Id": "100000000000000000000000000000044",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessProcess",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A sequence of activities that achieves an outcome."
+  },
+  {
+    "Id": "100000000000000000000000000000045",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessRule",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A declarative constraint or policy governing behavior."
+  },
+  {
+    "Id": "100000000000000000000000000000046",
+    "ParentId": "100000000000000000000000000000040",
+    "Name": "BusinessWorkflow",
+    "PayanarssTypeId": "100000000000000000000000000000040",
+    "Attributes": [],
+    "Description": "A defined sequence of tasks, states, and transitions."
+  },
+  {
+    "Id": "100000000000000000000000000000047",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "LookupType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Root category for reference-data domains and enumerations."
+  },
+  {
+    "Id": "100000000000000000000000000000048",
+    "ParentId": "100000000000000000000000000000047",
+    "Name": "LookupValueType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Type representing one permitted value in a lookup domain."
+  },
+  {
+    "Id": "100000000000000000000000000000049",
+    "ParentId": "100000000000000000000000000000047",
+    "Name": "StaticLookupType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Lookup domain with predefined values."
+  },
+  {
+    "Id": "100000000000000000000000000000050",
+    "ParentId": "100000000000000000000000000000047",
+    "Name": "DynamicLookupType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Lookup domain whose values are maintained at runtime."
+  },
+  {
+    "Id": "100000000000000000000000000000051",
+    "ParentId": "100000000000000000000000000000047",
+    "Name": "HierarchicalLookupType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Lookup domain whose values have parent-child relationships."
+  },
+  {
+    "Id": "100000000000000000000000000000052",
+    "ParentId": "100000000000000000000000000000047",
+    "Name": "ExternalLookupType",
+    "PayanarssTypeId": "100000000000000000000000000000047",
+    "Attributes": [],
+    "Description": "Lookup domain sourced from an external system."
+  },
+  {
+    "Id": "100000000000000000000000000000053",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "SyntaxType",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Root category for language, query, and expression syntax definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000054",
+    "ParentId": "100000000000000000000000000000053",
+    "Name": "CodeSyntax",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Syntax rules for programming-language constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000055",
+    "ParentId": "100000000000000000000000000000053",
+    "Name": "SQLSyntax",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Syntax rules for SQL statements and clauses."
+  },
+  {
+    "Id": "100000000000000000000000000000056",
+    "ParentId": "100000000000000000000000000000053",
+    "Name": "ExpressionSyntax",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Syntax rules for expressions and formulas."
+  },
+  {
+    "Id": "100000000000000000000000000000057",
+    "ParentId": "100000000000000000000000000000053",
+    "Name": "JsonSyntax",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Syntax and structural rules for JSON."
+  },
+  {
+    "Id": "100000000000000000000000000000058",
+    "ParentId": "100000000000000000000000000000053",
+    "Name": "XmlSyntax",
+    "PayanarssTypeId": "100000000000000000000000000000053",
+    "Attributes": [],
+    "Description": "Syntax and structural rules for XML."
+  },
+  {
+    "Id": "100000000000000000000000000000059",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ProgrammingLanguageType",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "Root category for programming language definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000060",
+    "ParentId": "100000000000000000000000000000059",
+    "Name": "CSharp",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "C# language syntax and constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000061",
+    "ParentId": "100000000000000000000000000000059",
+    "Name": "JavaScript",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "JavaScript language syntax and constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000062",
+    "ParentId": "100000000000000000000000000000059",
+    "Name": "TypeScript",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "TypeScript language syntax and constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000063",
+    "ParentId": "100000000000000000000000000000059",
+    "Name": "Python",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "Python language syntax and constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000064",
+    "ParentId": "100000000000000000000000000000059",
+    "Name": "PHP",
+    "PayanarssTypeId": "100000000000000000000000000000059",
+    "Attributes": [],
+    "Description": "PHP language syntax and constructs."
+  },
+  {
+    "Id": "100000000000000000000000000000065",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "OperatorType",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Root category for operators used in expressions."
+  },
+  {
+    "Id": "100000000000000000000000000000066",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "ArithmeticOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that perform numeric calculations."
+  },
+  {
+    "Id": "100000000000000000000000000000067",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "LogicalOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that combine or negate Boolean conditions."
+  },
+  {
+    "Id": "100000000000000000000000000000068",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "ComparisonOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that compare two values."
+  },
+  {
+    "Id": "100000000000000000000000000000069",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "AssignmentOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that assign or update values."
+  },
+  {
+    "Id": "100000000000000000000000000000070",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "BitwiseOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that manipulate individual bits."
+  },
+  {
+    "Id": "100000000000000000000000000000071",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "StringOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators for string concatenation or matching."
+  },
+  {
+    "Id": "100000000000000000000000000000072",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "UnaryOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Operators that take one operand."
+  },
+  {
+    "Id": "100000000000000000000000000000073",
+    "ParentId": "100000000000000000000000000000065",
+    "Name": "TernaryOperator",
+    "PayanarssTypeId": "100000000000000000000000000000065",
+    "Attributes": [],
+    "Description": "Conditional operator that selects between two expressions."
+  },
+  {
+    "Id": "100000000000000000000000000000074",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ArithmeticOperator",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Arithmetic operator definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000075",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "+",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Addition: adds two numeric operands."
+  },
+  {
+    "Id": "100000000000000000000000000000076",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "-",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Subtraction: subtracts the right operand from the left."
+  },
+  {
+    "Id": "100000000000000000000000000000077",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "*",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Multiplication."
+  },
+  {
+    "Id": "100000000000000000000000000000078",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "/",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Division."
+  },
+  {
+    "Id": "100000000000000000000000000000079",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "%",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Modulo: returns the remainder."
+  },
+  {
+    "Id": "100000000000000000000000000000080",
+    "ParentId": "100000000000000000000000000000074",
+    "Name": "**",
+    "PayanarssTypeId": "100000000000000000000000000000074",
+    "Attributes": [],
+    "Description": "Exponentiation where supported."
+  },
+  {
+    "Id": "100000000000000000000000000000081",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "LogicalOperator",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "Logical operator definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000082",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "AND",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "True when both operands are true."
+  },
+  {
+    "Id": "100000000000000000000000000000083",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "OR",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "True when at least one operand is true."
+  },
+  {
+    "Id": "100000000000000000000000000000084",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "NOT",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "Negates a Boolean operand."
+  },
+  {
+    "Id": "100000000000000000000000000000085",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "XOR",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "True when operands differ."
+  },
+  {
+    "Id": "100000000000000000000000000000086",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "&&",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "Short-circuit logical AND in supported languages."
+  },
+  {
+    "Id": "100000000000000000000000000000087",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "||",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "Short-circuit logical OR in supported languages."
+  },
+  {
+    "Id": "100000000000000000000000000000088",
+    "ParentId": "100000000000000000000000000000081",
+    "Name": "!",
+    "PayanarssTypeId": "100000000000000000000000000000081",
+    "Attributes": [],
+    "Description": "Logical negation in supported languages."
+  },
+  {
+    "Id": "100000000000000000000000000000089",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ComparisonOperator",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Comparison operator definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000090",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": "=",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Equality comparison; exact token varies by language."
+  },
+  {
+    "Id": "100000000000000000000000000000091",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": "!=",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Not-equal comparison."
+  },
+  {
+    "Id": "100000000000000000000000000000092",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": "<",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Less-than comparison."
+  },
+  {
+    "Id": "100000000000000000000000000000093",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": ">",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Greater-than comparison."
+  },
+  {
+    "Id": "100000000000000000000000000000094",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": "<=",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Less-than-or-equal comparison."
+  },
+  {
+    "Id": "100000000000000000000000000000095",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": ">=",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Greater-than-or-equal comparison."
+  },
+  {
+    "Id": "100000000000000000000000000000096",
+    "ParentId": "100000000000000000000000000000089",
+    "Name": "IS NULL",
+    "PayanarssTypeId": "100000000000000000000000000000089",
+    "Attributes": [],
+    "Description": "Tests whether a value is NULL in SQL."
+  },
+  {
+    "Id": "100000000000000000000000000000097",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "AssignmentOperator",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Assignment operator definitions."
+  },
+  {
+    "Id": "100000000000000000000000000000098",
+    "ParentId": "100000000000000000000000000000097",
+    "Name": "=",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Assigns the right-hand value to the left-hand target."
+  },
+  {
+    "Id": "100000000000000000000000000000099",
+    "ParentId": "100000000000000000000000000000097",
+    "Name": "+=",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Adds and assigns."
+  },
+  {
+    "Id": "100000000000000000000000000000100",
+    "ParentId": "100000000000000000000000000000097",
+    "Name": "-=",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Subtracts and assigns."
+  },
+  {
+    "Id": "100000000000000000000000000000101",
+    "ParentId": "100000000000000000000000000000097",
+    "Name": "*=",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Multiplies and assigns."
+  },
+  {
+    "Id": "100000000000000000000000000000102",
+    "ParentId": "100000000000000000000000000000097",
+    "Name": "/=",
+    "PayanarssTypeId": "100000000000000000000000000000097",
+    "Attributes": [],
+    "Description": "Divides and assigns."
+  },
+  {
+    "Id": "100000000000000000000000000000103",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "ExcelFunctionType",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Root category for spreadsheet functions."
+  },
+  {
+    "Id": "100000000000000000000000000000104",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "MathAndTrigonometry",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000105",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "SUM",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SUM function."
+  },
+  {
+    "Id": "100000000000000000000000000000106",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "PRODUCT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel PRODUCT function."
+  },
+  {
+    "Id": "100000000000000000000000000000107",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "ABS",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ABS function."
+  },
+  {
+    "Id": "100000000000000000000000000000108",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "ROUND",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ROUND function."
+  },
+  {
+    "Id": "100000000000000000000000000000109",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "ROUNDUP",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ROUNDUP function."
+  },
+  {
+    "Id": "100000000000000000000000000000110",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "ROUNDDOWN",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ROUNDDOWN function."
+  },
+  {
+    "Id": "100000000000000000000000000000111",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "INT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel INT function."
+  },
+  {
+    "Id": "100000000000000000000000000000112",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "MOD",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MOD function."
+  },
+  {
+    "Id": "100000000000000000000000000000113",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "POWER",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel POWER function."
+  },
+  {
+    "Id": "100000000000000000000000000000114",
+    "ParentId": "100000000000000000000000000000104",
+    "Name": "SQRT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SQRT function."
+  },
+  {
+    "Id": "100000000000000000000000000000115",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "Statistical",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000116",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "AVERAGE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel AVERAGE function."
+  },
+  {
+    "Id": "100000000000000000000000000000117",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "MEDIAN",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MEDIAN function."
+  },
+  {
+    "Id": "100000000000000000000000000000118",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "MIN",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MIN function."
+  },
+  {
+    "Id": "100000000000000000000000000000119",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "MAX",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MAX function."
+  },
+  {
+    "Id": "100000000000000000000000000000120",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "COUNT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel COUNT function."
+  },
+  {
+    "Id": "100000000000000000000000000000121",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "COUNTA",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel COUNTA function."
+  },
+  {
+    "Id": "100000000000000000000000000000122",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "COUNTIF",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel COUNTIF function."
+  },
+  {
+    "Id": "100000000000000000000000000000123",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "COUNTIFS",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel COUNTIFS function."
+  },
+  {
+    "Id": "100000000000000000000000000000124",
+    "ParentId": "100000000000000000000000000000115",
+    "Name": "STDEV.S",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel STDEV.S function."
+  },
+  {
+    "Id": "100000000000000000000000000000125",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "Logical",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000126",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "IF",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel IF function."
+  },
+  {
+    "Id": "100000000000000000000000000000127",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "IFS",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel IFS function."
+  },
+  {
+    "Id": "100000000000000000000000000000128",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "AND",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel AND function."
+  },
+  {
+    "Id": "100000000000000000000000000000129",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "OR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel OR function."
+  },
+  {
+    "Id": "100000000000000000000000000000130",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "NOT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel NOT function."
+  },
+  {
+    "Id": "100000000000000000000000000000131",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "IFERROR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel IFERROR function."
+  },
+  {
+    "Id": "100000000000000000000000000000132",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "IFNA",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel IFNA function."
+  },
+  {
+    "Id": "100000000000000000000000000000133",
+    "ParentId": "100000000000000000000000000000125",
+    "Name": "SWITCH",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SWITCH function."
+  },
+  {
+    "Id": "100000000000000000000000000000134",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "Text",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000135",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "CONCAT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel CONCAT function."
+  },
+  {
+    "Id": "100000000000000000000000000000136",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "CONCATENATE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel CONCATENATE function."
+  },
+  {
+    "Id": "100000000000000000000000000000137",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "TEXT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel TEXT function."
+  },
+  {
+    "Id": "100000000000000000000000000000138",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "LEFT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel LEFT function."
+  },
+  {
+    "Id": "100000000000000000000000000000139",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "RIGHT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel RIGHT function."
+  },
+  {
+    "Id": "100000000000000000000000000000140",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "MID",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MID function."
+  },
+  {
+    "Id": "100000000000000000000000000000141",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "LEN",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel LEN function."
+  },
+  {
+    "Id": "100000000000000000000000000000142",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "TRIM",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel TRIM function."
+  },
+  {
+    "Id": "100000000000000000000000000000143",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "UPPER",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel UPPER function."
+  },
+  {
+    "Id": "100000000000000000000000000000144",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "LOWER",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel LOWER function."
+  },
+  {
+    "Id": "100000000000000000000000000000145",
+    "ParentId": "100000000000000000000000000000134",
+    "Name": "SUBSTITUTE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SUBSTITUTE function."
+  },
+  {
+    "Id": "100000000000000000000000000000146",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "DateAndTime",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000147",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "TODAY",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel TODAY function."
+  },
+  {
+    "Id": "100000000000000000000000000000148",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "NOW",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel NOW function."
+  },
+  {
+    "Id": "100000000000000000000000000000149",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "DATE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel DATE function."
+  },
+  {
+    "Id": "100000000000000000000000000000150",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "YEAR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel YEAR function."
+  },
+  {
+    "Id": "100000000000000000000000000000151",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "MONTH",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MONTH function."
+  },
+  {
+    "Id": "100000000000000000000000000000152",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "DAY",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel DAY function."
+  },
+  {
+    "Id": "100000000000000000000000000000153",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "HOUR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel HOUR function."
+  },
+  {
+    "Id": "100000000000000000000000000000154",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "MINUTE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MINUTE function."
+  },
+  {
+    "Id": "100000000000000000000000000000155",
+    "ParentId": "100000000000000000000000000000146",
+    "Name": "NETWORKDAYS",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel NETWORKDAYS function."
+  },
+  {
+    "Id": "100000000000000000000000000000156",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "LookupAndReference",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000157",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "XLOOKUP",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel XLOOKUP function."
+  },
+  {
+    "Id": "100000000000000000000000000000158",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "VLOOKUP",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel VLOOKUP function."
+  },
+  {
+    "Id": "100000000000000000000000000000159",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "HLOOKUP",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel HLOOKUP function."
+  },
+  {
+    "Id": "100000000000000000000000000000160",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "INDEX",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel INDEX function."
+  },
+  {
+    "Id": "100000000000000000000000000000161",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "MATCH",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel MATCH function."
+  },
+  {
+    "Id": "100000000000000000000000000000162",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "XMATCH",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel XMATCH function."
+  },
+  {
+    "Id": "100000000000000000000000000000163",
+    "ParentId": "100000000000000000000000000000156",
+    "Name": "CHOOSE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel CHOOSE function."
+  },
+  {
+    "Id": "100000000000000000000000000000164",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "Information",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000165",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "ISNUMBER",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ISNUMBER function."
+  },
+  {
+    "Id": "100000000000000000000000000000166",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "ISTEXT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ISTEXT function."
+  },
+  {
+    "Id": "100000000000000000000000000000167",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "ISBLANK",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ISBLANK function."
+  },
+  {
+    "Id": "100000000000000000000000000000168",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "ISERROR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ISERROR function."
+  },
+  {
+    "Id": "100000000000000000000000000000169",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "ISLOGICAL",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel ISLOGICAL function."
+  },
+  {
+    "Id": "100000000000000000000000000000170",
+    "ParentId": "100000000000000000000000000000164",
+    "Name": "TYPE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel TYPE function."
+  },
+  {
+    "Id": "100000000000000000000000000000171",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "Financial",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000172",
+    "ParentId": "100000000000000000000000000000171",
+    "Name": "PMT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel PMT function."
+  },
+  {
+    "Id": "100000000000000000000000000000173",
+    "ParentId": "100000000000000000000000000000171",
+    "Name": "PV",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel PV function."
+  },
+  {
+    "Id": "100000000000000000000000000000174",
+    "ParentId": "100000000000000000000000000000171",
+    "Name": "FV",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel FV function."
+  },
+  {
+    "Id": "100000000000000000000000000000175",
+    "ParentId": "100000000000000000000000000000171",
+    "Name": "NPV",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel NPV function."
+  },
+  {
+    "Id": "100000000000000000000000000000176",
+    "ParentId": "100000000000000000000000000000171",
+    "Name": "IRR",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel IRR function."
+  },
+  {
+    "Id": "100000000000000000000000000000177",
+    "ParentId": "100000000000000000000000000000103",
+    "Name": "DynamicArray",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel function family."
+  },
+  {
+    "Id": "100000000000000000000000000000178",
+    "ParentId": "100000000000000000000000000000177",
+    "Name": "FILTER",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel FILTER function."
+  },
+  {
+    "Id": "100000000000000000000000000000179",
+    "ParentId": "100000000000000000000000000000177",
+    "Name": "SORT",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SORT function."
+  },
+  {
+    "Id": "100000000000000000000000000000180",
+    "ParentId": "100000000000000000000000000000177",
+    "Name": "SORTBY",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SORTBY function."
+  },
+  {
+    "Id": "100000000000000000000000000000181",
+    "ParentId": "100000000000000000000000000000177",
+    "Name": "UNIQUE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel UNIQUE function."
+  },
+  {
+    "Id": "100000000000000000000000000000182",
+    "ParentId": "100000000000000000000000000000177",
+    "Name": "SEQUENCE",
+    "PayanarssTypeId": "100000000000000000000000000000103",
+    "Attributes": [],
+    "Description": "Excel SEQUENCE function."
+  },
+  {
+    "Id": "100000000000000000000000000000183",
+    "ParentId": "100000000000000000000000000000000",
+    "Name": "SqlStatementType",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Root category for SQL statement families."
+  },
+  {
+    "Id": "100000000000000000000000000000184",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "SELECT",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Retrieves rows from one or more sources."
+  },
+  {
+    "Id": "100000000000000000000000000000185",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "INSERT",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Adds rows to a table."
+  },
+  {
+    "Id": "100000000000000000000000000000186",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "UPDATE",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Modifies existing rows."
+  },
+  {
+    "Id": "100000000000000000000000000000187",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "DELETE",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Removes rows."
+  },
+  {
+    "Id": "100000000000000000000000000000188",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "CREATE",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Creates a database object."
+  },
+  {
+    "Id": "100000000000000000000000000000189",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "ALTER",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Changes a database object definition."
+  },
+  {
+    "Id": "100000000000000000000000000000190",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "DROP",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Removes a database object."
+  },
+  {
+    "Id": "100000000000000000000000000000191",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "JOIN",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Combines rows from related sources."
+  },
+  {
+    "Id": "100000000000000000000000000000192",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "WHERE",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Filters rows by a predicate."
+  },
+  {
+    "Id": "100000000000000000000000000000193",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "GROUP BY",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Groups rows for aggregation."
+  },
+  {
+    "Id": "100000000000000000000000000000194",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "ORDER BY",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Sorts query results."
+  },
+  {
+    "Id": "100000000000000000000000000000195",
+    "ParentId": "100000000000000000000000000000183",
+    "Name": "WITH",
+    "PayanarssTypeId": "100000000000000000000000000000183",
+    "Attributes": [],
+    "Description": "Defines a common table expression."
+  },
+  {
+    "Id": "VIKI0000000000000000000000001",
+    "ParentId": "VIKI0000000000000000000000001",
+    "Name": "VIKI WORKS",
+    "PayanarssTypeId": "100000000000000000000000000000043",
+    "Attributes": [],
+    "Description": "Root node — VIKI Industry Business Use Case Master"
+  },
+  {
+    "Id": "mx0aixhmr2w20kty7qd",
+    "ParentId": "VIKI0000000000000000000000001",
+    "Name": "Purchase-to-Pay",
+    "PayanarssTypeId": "100000000000000000000000000000042",
+    "Attributes": [],
+    "Description": "Purchase to pay"
+  },
+  {
+    "Id": "P2P000000000000000000001",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerRFQ",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Customer request for quotation header. Captures the customer's request, commercial context and response deadline."
+  },
+  {
+    "Id": "P2P000000000000000000002",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier; immutable."
+  },
+  {
+    "Id": "P2P000000000000000000003",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within company and financial year; system-generated or controlled manual numbering."
+  },
+  {
+    "Id": "P2P000000000000000000004",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; cannot be later than the configured future-date tolerance."
+  },
+  {
+    "Id": "P2P000000000000000000005",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CustomerId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; references an active Customer master record."
+  },
+  {
+    "Id": "P2P000000000000000000006",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CustomerName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Required snapshot/display value; default from Customer; refresh only under controlled amendment."
+  },
+  {
+    "Id": "P2P000000000000000000007",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "BillingAddressId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; references a customer address valid on RFQDate."
+  },
+  {
+    "Id": "P2P000000000000000000008",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "ShippingAddressId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; delivery destination when supplied by customer."
+  },
+  {
+    "Id": "P2P000000000000000000009",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CustomerTaxRegistrationNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Conditional; capture the tax registration applicable to the transaction and jurisdiction."
+  },
+  {
+    "Id": "P2P000000000000000000010",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CurrencyCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; valid active currency; defaults from customer commercial profile."
+  },
+  {
+    "Id": "P2P000000000000000000011",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RequestedDeliveryDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; must not precede RFQDate."
+  },
+  {
+    "Id": "P2P000000000000000000012",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "ResponseDueDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; must be on or after RFQDate."
+  },
+  {
+    "Id": "P2P000000000000000000013",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "PaymentTermsId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; proposed terms only, not binding until accepted."
+  },
+  {
+    "Id": "P2P000000000000000000014",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "DeliveryNotes",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; customer delivery instructions."
+  },
+  {
+    "Id": "P2P000000000000000000015",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; controlled status: Draft, Submitted, Quoted, PartiallyQuoted, Closed, Cancelled, Expired."
+  },
+  {
+    "Id": "P2P000000000000000000016",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "Remarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; free-text internal or customer-facing notes subject to access policy."
+  },
+  {
+    "Id": "P2P000000000000000000017",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CreatedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; system-populated user identifier; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000018",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "CreatedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated timestamp; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000019",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "ModifiedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; system-populated on update; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000020",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "ModifiedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Optional; system-generated on update; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000021",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQ_CUSTOMER_ACTIVE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Customer must exist and be active on submission; inactive customers may be retained for historical viewing only."
+  },
+  {
+    "Id": "P2P000000000000000000022",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQ_DUE_DATE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "ResponseDueDate must be greater than or equal to RFQDate; expired RFQs cannot be newly quoted without authorized reopening."
+  },
+  {
+    "Id": "P2P000000000000000000023",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQ_STATUS_TRANSITION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Only permitted status transitions are allowed; submitted RFQs require controlled amendment and audit history."
+  },
+  {
+    "Id": "P2P000000000000000000024",
+    "ParentId": "P2P000000000000000000001",
+    "Name": "RFQ_TAX_ID",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Customer tax registration must be validated against the applicable country/jurisdiction rules when tax applicability requires it."
+  },
+  {
+    "Id": "P2P000000000000000000025",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerRFQLine",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Requested products or services within a customer RFQ; one RFQ can contain multiple lines."
+  },
+  {
+    "Id": "P2P000000000000000000026",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RFQLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier; immutable."
+  },
+  {
+    "Id": "P2P000000000000000000027",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RFQId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; parent CustomerRFQ reference."
+  },
+  {
+    "Id": "P2P000000000000000000028",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "LineNumber",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive integer; unique within RFQ."
+  },
+  {
+    "Id": "P2P000000000000000000029",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "ProductId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory where the request maps to a catalog item; otherwise ProductDescription is required."
+  },
+  {
+    "Id": "P2P000000000000000000030",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "ProductCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Conditional; product code snapshot from product master."
+  },
+  {
+    "Id": "P2P000000000000000000031",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "ProductName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; product name or requested description."
+  },
+  {
+    "Id": "P2P000000000000000000032",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "ProductDescription",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Conditional; required for non-catalog or customer-described items."
+  },
+  {
+    "Id": "P2P000000000000000000033",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RequestedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; greater than zero; precision follows UOM configuration."
+  },
+  {
+    "Id": "P2P000000000000000000034",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "UOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid unit of measure; quantity precision must comply with UOM."
+  },
+  {
+    "Id": "P2P000000000000000000035",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "TargetUnitPrice",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative indicative customer target price."
+  },
+  {
+    "Id": "P2P000000000000000000036",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RequiredDeliveryDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; cannot precede RFQDate unless backdated requests are explicitly permitted."
+  },
+  {
+    "Id": "P2P000000000000000000037",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "DeliveryLocationId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; valid ship-to/location reference."
+  },
+  {
+    "Id": "P2P000000000000000000038",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "LineRemarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; technical specifications and line-level delivery notes."
+  },
+  {
+    "Id": "P2P000000000000000000039",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RFQ_LINE_QUANTITY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequestedQuantity must be greater than zero and use the configured decimal precision for its UOM."
+  },
+  {
+    "Id": "P2P000000000000000000040",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RFQ_LINE_PRODUCT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "ProductId must reference an active sellable product when supplied; free-text lines require ProductDescription."
+  },
+  {
+    "Id": "P2P000000000000000000041",
+    "ParentId": "P2P000000000000000000025",
+    "Name": "RFQ_LINE_NUMBER",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "LineNumber must be unique within the RFQ."
+  },
+  {
+    "Id": "P2P000000000000000000042",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerSalesOrder",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Customer sales order header used as an upstream demand source for production and material planning."
+  },
+  {
+    "Id": "P2P000000000000000000043",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SalesOrderId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier; immutable."
+  },
+  {
+    "Id": "P2P000000000000000000044",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SalesOrderNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within company and numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000045",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SalesOrderDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; must fall within an open accounting period where integrated with finance."
+  },
+  {
+    "Id": "P2P000000000000000000046",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CustomerId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; references an active or historically valid customer."
+  },
+  {
+    "Id": "P2P000000000000000000047",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CustomerName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot; defaults from Customer master."
+  },
+  {
+    "Id": "P2P000000000000000000048",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "BillingAddressId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory according to invoicing policy; address must be valid on order date."
+  },
+  {
+    "Id": "P2P000000000000000000049",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "ShippingAddressId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory when physical delivery is required."
+  },
+  {
+    "Id": "P2P000000000000000000050",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CustomerTaxIdentificationNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Conditional; required when tax rules require customer registration details."
+  },
+  {
+    "Id": "P2P000000000000000000051",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CurrencyCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; active transaction currency."
+  },
+  {
+    "Id": "P2P000000000000000000052",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "ExchangeRate",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Required for foreign-currency orders; positive; source and effective date must be auditable."
+  },
+  {
+    "Id": "P2P000000000000000000053",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "PaymentTermsId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory unless customer-specific policy permits otherwise."
+  },
+  {
+    "Id": "P2P000000000000000000054",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "RequestedDeliveryDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional at header; line dates may override."
+  },
+  {
+    "Id": "P2P000000000000000000055",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "OrderStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Draft, PendingApproval, Approved, PartiallyDelivered, Delivered, Closed, Cancelled."
+  },
+  {
+    "Id": "P2P000000000000000000056",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SubtotalAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated; sum of eligible line amounts before document-level adjustments."
+  },
+  {
+    "Id": "P2P000000000000000000057",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "DiscountAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated or approved manual document discount; cannot exceed configured limits."
+  },
+  {
+    "Id": "P2P000000000000000000058",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "TaxAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from tax details and jurisdiction configuration."
+  },
+  {
+    "Id": "P2P000000000000000000059",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "AdditionalChargesAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from freight, insurance and other charge lines."
+  },
+  {
+    "Id": "P2P000000000000000000060",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "NetAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated according to configured discount and charge sequence."
+  },
+  {
+    "Id": "P2P000000000000000000061",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "GrossAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated final payable/receivable total including applicable taxes and charges."
+  },
+  {
+    "Id": "P2P000000000000000000062",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CustomerReference",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; customer's PO or reference number."
+  },
+  {
+    "Id": "P2P000000000000000000063",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "Remarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; order-level notes."
+  },
+  {
+    "Id": "P2P000000000000000000064",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CreatedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated user identifier; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000065",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "CreatedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated timestamp; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000066",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SO_CUSTOMER_VALID",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Customer must be valid for the order date and permitted for sales."
+  },
+  {
+    "Id": "P2P000000000000000000067",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SO_NUMBER_UNIQUE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "SalesOrderNumber must be unique within its configured numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000068",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SO_LINE_TOTALS",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Header totals must equal the sum of line totals and document-level adjustments using configured rounding rules."
+  },
+  {
+    "Id": "P2P000000000000000000069",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SO_PERIOD_OPEN",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Order posting/approval must comply with financial-period controls when the order creates accounting impact."
+  },
+  {
+    "Id": "P2P000000000000000000070",
+    "ParentId": "P2P000000000000000000042",
+    "Name": "SO_APPROVAL",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Order approval is required according to configurable customer, value, margin and credit-control thresholds."
+  },
+  {
+    "Id": "P2P000000000000000000071",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerSalesOrderLine",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Sales order product/service detail; supports partial fulfilment and demand pegging."
+  },
+  {
+    "Id": "P2P000000000000000000072",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SalesOrderLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000073",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SalesOrderId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; parent CustomerSalesOrder reference."
+  },
+  {
+    "Id": "P2P000000000000000000074",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "LineNumber",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive and unique within SalesOrder."
+  },
+  {
+    "Id": "P2P000000000000000000075",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "ProductId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; active sellable product reference."
+  },
+  {
+    "Id": "P2P000000000000000000076",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "ProductCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from product master."
+  },
+  {
+    "Id": "P2P000000000000000000077",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "ProductName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from product master."
+  },
+  {
+    "Id": "P2P000000000000000000078",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "Description",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; order-specific specification."
+  },
+  {
+    "Id": "P2P000000000000000000079",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "OrderedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; greater than zero."
+  },
+  {
+    "Id": "P2P000000000000000000080",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "UOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid sales UOM."
+  },
+  {
+    "Id": "P2P000000000000000000081",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "BaseQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from UOM conversion; used for inventory and planning."
+  },
+  {
+    "Id": "P2P000000000000000000082",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "UnitRate",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; non-negative; currency precision applies."
+  },
+  {
+    "Id": "P2P000000000000000000083",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "DiscountPercent",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; range 0–100 subject to authorization."
+  },
+  {
+    "Id": "P2P000000000000000000084",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "DiscountAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated or controlled override; cannot create negative line value."
+  },
+  {
+    "Id": "P2P000000000000000000085",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "TaxCodeId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Conditional; applicable tax code determined by ship-from/ship-to and product tax category."
+  },
+  {
+    "Id": "P2P000000000000000000086",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "TaxPercent",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Derived from tax configuration; do not treat as the authoritative tax rate when multiple components apply."
+  },
+  {
+    "Id": "P2P000000000000000000087",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "TaxAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from taxable base and tax components."
+  },
+  {
+    "Id": "P2P000000000000000000088",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "LineNetAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated after line discount and before tax, according to pricing policy."
+  },
+  {
+    "Id": "P2P000000000000000000089",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "LineGrossAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated line total including applicable tax and allocated charges."
+  },
+  {
+    "Id": "P2P000000000000000000090",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "RequestedDeliveryDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; must comply with customer promise and planning constraints."
+  },
+  {
+    "Id": "P2P000000000000000000091",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "WarehouseId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; required before allocation/picking where warehouse-managed fulfilment applies."
+  },
+  {
+    "Id": "P2P000000000000000000092",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "DeliveredQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated from posted delivery documents; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000093",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "OpenQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated as OrderedQuantity minus cancelled and fulfilled quantities; cannot be negative."
+  },
+  {
+    "Id": "P2P000000000000000000094",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "LineStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Open, PartiallyDelivered, Delivered, Closed, Cancelled."
+  },
+  {
+    "Id": "P2P000000000000000000095",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_QTY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "OrderedQuantity must be greater than zero; fulfilled quantity cannot exceed ordered quantity except authorized over-delivery tolerance."
+  },
+  {
+    "Id": "P2P000000000000000000096",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_PRODUCT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Product must be active and sellable on SalesOrderDate."
+  },
+  {
+    "Id": "P2P000000000000000000097",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_UOM",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "UOM conversion must exist and produce a valid BaseQuantity."
+  },
+  {
+    "Id": "P2P000000000000000000098",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_PRICE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "UnitRate and discounts must satisfy customer price-list, contract and margin controls."
+  },
+  {
+    "Id": "P2P000000000000000000099",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_TAX",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Tax must be calculated from effective tax configuration; stored tax values must retain calculation trace."
+  },
+  {
+    "Id": "P2P000000000000000000100",
+    "ParentId": "P2P000000000000000000071",
+    "Name": "SO_LINE_OPEN_QTY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "OpenQuantity = OrderedQuantity - CancelledQuantity - DeliveredQuantity; negative open quantity is prohibited."
+  },
+  {
+    "Id": "P2P000000000000000000101",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerMonthlyRequirement",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Monthly customer demand forecast or schedule header, typically received through customer schedules or EDI."
+  },
+  {
+    "Id": "P2P000000000000000000102",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "MonthlyRequirementId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000103",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "RequirementNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within customer and schedule version."
+  },
+  {
+    "Id": "P2P000000000000000000104",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "CustomerId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; active customer reference."
+  },
+  {
+    "Id": "P2P000000000000000000105",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "RequirementMonth",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; integer 1–12."
+  },
+  {
+    "Id": "P2P000000000000000000106",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "RequirementYear",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; four-digit year within configured planning horizon."
+  },
+  {
+    "Id": "P2P000000000000000000107",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "ScheduleDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; date received or created."
+  },
+  {
+    "Id": "P2P000000000000000000108",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "ScheduleVersion",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive; increments for revised schedules."
+  },
+  {
+    "Id": "P2P000000000000000000109",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "ScheduleType",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Forecast, Firm, PlanningRelease, ShippingSchedule."
+  },
+  {
+    "Id": "P2P000000000000000000110",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "CurrencyCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; required when schedule carries monetary values."
+  },
+  {
+    "Id": "P2P000000000000000000111",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "SourceReference",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; customer schedule/EDI reference."
+  },
+  {
+    "Id": "P2P000000000000000000112",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "ScheduleStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Draft, Imported, Validated, Approved, Superseded, Cancelled."
+  },
+  {
+    "Id": "P2P000000000000000000113",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "CreatedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated timestamp; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000114",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "MR_MONTH_YEAR",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequirementMonth must be 1–12 and RequirementYear must be valid."
+  },
+  {
+    "Id": "P2P000000000000000000115",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "MR_VERSION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "A revised customer schedule must create a new version or controlled revision; prior versions remain auditable."
+  },
+  {
+    "Id": "P2P000000000000000000116",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "MR_CUSTOMER",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Customer must be active or historically valid for the schedule period."
+  },
+  {
+    "Id": "P2P000000000000000000117",
+    "ParentId": "P2P000000000000000000101",
+    "Name": "MR_FIRM_FORECAST",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Firm and forecast quantities must remain distinguishable; planning consumption rules must be configurable."
+  },
+  {
+    "Id": "P2P000000000000000000118",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "CustomerMonthlyRequirementLine",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Product-level monthly customer requirement quantities, split by date bucket and destination where needed."
+  },
+  {
+    "Id": "P2P000000000000000000119",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "RequirementLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000120",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "MonthlyRequirementId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; parent CustomerMonthlyRequirement reference."
+  },
+  {
+    "Id": "P2P000000000000000000121",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "LineNumber",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive and unique within schedule."
+  },
+  {
+    "Id": "P2P000000000000000000122",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ProductId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory when mapped to product master."
+  },
+  {
+    "Id": "P2P000000000000000000123",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ProductCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; product code or customer part number."
+  },
+  {
+    "Id": "P2P000000000000000000124",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ProductName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; product description snapshot."
+  },
+  {
+    "Id": "P2P000000000000000000125",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "RequiredQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; non-negative; zero permitted only for cancellation/forecast reset lines."
+  },
+  {
+    "Id": "P2P000000000000000000126",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "UOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid demand UOM."
+  },
+  {
+    "Id": "P2P000000000000000000127",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "RequirementDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; date-bucket requirement; must belong to schedule horizon unless exception allowed."
+  },
+  {
+    "Id": "P2P000000000000000000128",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ShipToLocationId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; valid customer delivery location."
+  },
+  {
+    "Id": "P2P000000000000000000129",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "FirmQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative; cannot exceed RequiredQuantity unless business policy defines separate buckets."
+  },
+  {
+    "Id": "P2P000000000000000000130",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ForecastQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative; distinguish from firm demand."
+  },
+  {
+    "Id": "P2P000000000000000000131",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "ConsumedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated quantity consumed by sales orders; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000132",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "LineRemarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; customer schedule notes."
+  },
+  {
+    "Id": "P2P000000000000000000133",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "MR_LINE_QTY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequiredQuantity, FirmQuantity and ForecastQuantity cannot be negative."
+  },
+  {
+    "Id": "P2P000000000000000000134",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "MR_LINE_PRODUCT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Product code must map to a valid product or be routed to controlled item-master onboarding."
+  },
+  {
+    "Id": "P2P000000000000000000135",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "MR_CONSUMPTION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Schedule consumption must follow configured customer, product, date-bucket and tolerance rules."
+  },
+  {
+    "Id": "P2P000000000000000000136",
+    "ParentId": "P2P000000000000000000118",
+    "Name": "MR_UOM",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Demand UOM must convert to the product base UOM."
+  },
+  {
+    "Id": "P2P000000000000000000137",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "MonthlyProductionPlan",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Production planning header for a planning period, plant and version."
+  },
+  {
+    "Id": "P2P000000000000000000138",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "ProductionPlanId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000139",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within plant and planning period."
+  },
+  {
+    "Id": "P2P000000000000000000140",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanMonth",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; integer 1–12."
+  },
+  {
+    "Id": "P2P000000000000000000141",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanYear",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; four-digit year."
+  },
+  {
+    "Id": "P2P000000000000000000142",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlantId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid active plant."
+  },
+  {
+    "Id": "P2P000000000000000000143",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanningRunDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated or imported planning run timestamp."
+  },
+  {
+    "Id": "P2P000000000000000000144",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanVersion",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive; each replanning run is versioned."
+  },
+  {
+    "Id": "P2P000000000000000000145",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanningHorizonStart",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; start date of planning horizon."
+  },
+  {
+    "Id": "P2P000000000000000000146",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanningHorizonEnd",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; end date on or after start date."
+  },
+  {
+    "Id": "P2P000000000000000000147",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "DemandSource",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; SalesOrder, CustomerSchedule, Forecast, Manual, Combined."
+  },
+  {
+    "Id": "P2P000000000000000000148",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PlanStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Draft, Calculated, Reviewed, Approved, Released, Superseded, Cancelled."
+  },
+  {
+    "Id": "P2P000000000000000000149",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "ApprovedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; populated on approval; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000150",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "ApprovedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Optional; populated on approval; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000151",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PLAN_HORIZON",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "PlanningHorizonEnd must be on or after PlanningHorizonStart."
+  },
+  {
+    "Id": "P2P000000000000000000152",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PLAN_VERSION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "A released plan must not be overwritten; revisions create a new PlanVersion."
+  },
+  {
+    "Id": "P2P000000000000000000153",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PLAN_PLANT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Plant must be active and authorized for the selected products."
+  },
+  {
+    "Id": "P2P000000000000000000154",
+    "ParentId": "P2P000000000000000000137",
+    "Name": "PLAN_APPROVAL",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Only approved/released plans may generate material requirements or production orders, subject to configuration."
+  },
+  {
+    "Id": "P2P000000000000000000155",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "MonthlyProductionPlanLine",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Planned product quantities by period, plant, production line and demand source."
+  },
+  {
+    "Id": "P2P000000000000000000156",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductionPlanLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000157",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductionPlanId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; parent MonthlyProductionPlan reference."
+  },
+  {
+    "Id": "P2P000000000000000000158",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "LineNumber",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive and unique within plan."
+  },
+  {
+    "Id": "P2P000000000000000000159",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; active manufactured product reference."
+  },
+  {
+    "Id": "P2P000000000000000000160",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from product master."
+  },
+  {
+    "Id": "P2P000000000000000000161",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from product master."
+  },
+  {
+    "Id": "P2P000000000000000000162",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "PlannedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; non-negative; precision follows production UOM."
+  },
+  {
+    "Id": "P2P000000000000000000163",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "UOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid production UOM."
+  },
+  {
+    "Id": "P2P000000000000000000164",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "RequiredStartDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; must be within planning horizon unless exception is approved."
+  },
+  {
+    "Id": "P2P000000000000000000165",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "RequiredCompletionDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Optional; must be on or after RequiredStartDate."
+  },
+  {
+    "Id": "P2P000000000000000000166",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "ProductionLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; valid production line/capacity resource."
+  },
+  {
+    "Id": "P2P000000000000000000167",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "DemandReferenceType",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; SalesOrder, CustomerSchedule, Forecast, StockReplenishment."
+  },
+  {
+    "Id": "P2P000000000000000000168",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "DemandReferenceId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; source demand identifier."
+  },
+  {
+    "Id": "P2P000000000000000000169",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "FirmPlannedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative firm portion."
+  },
+  {
+    "Id": "P2P000000000000000000170",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "Remarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; planner comments."
+  },
+  {
+    "Id": "P2P000000000000000000171",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "PLAN_LINE_QTY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "PlannedQuantity must be non-negative and respect product/UOM precision."
+  },
+  {
+    "Id": "P2P000000000000000000172",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "PLAN_LINE_DATES",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Completion date cannot precede start date; dates outside horizon require an authorized exception."
+  },
+  {
+    "Id": "P2P000000000000000000173",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "PLAN_DEMAND_TRACE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Where demand pegging is enabled, each firm planned quantity must retain its source demand reference."
+  },
+  {
+    "Id": "P2P000000000000000000174",
+    "ParentId": "P2P000000000000000000155",
+    "Name": "PLAN_CAPACITY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Planned quantities must be checked against available capacity where finite-capacity planning is enabled."
+  },
+  {
+    "Id": "P2P000000000000000000175",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "MaterialMaster",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Procurement material master used by MRP, purchase indents, purchase orders, receipts and inventory."
+  },
+  {
+    "Id": "P2P000000000000000000176",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000177",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within company or configured item-numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000178",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; material description."
+  },
+  {
+    "Id": "P2P000000000000000000179",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialDescription",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; technical/commercial specification."
+  },
+  {
+    "Id": "P2P000000000000000000180",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialCategoryId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid material category."
+  },
+  {
+    "Id": "P2P000000000000000000181",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialType",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; RawMaterial, Component, Consumable, Packing, Tool, Service, CapitalItem or configured type."
+  },
+  {
+    "Id": "P2P000000000000000000182",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "BaseUOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid base unit of measure."
+  },
+  {
+    "Id": "P2P000000000000000000183",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "PurchaseUOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid purchase UOM convertible to base UOM."
+  },
+  {
+    "Id": "P2P000000000000000000184",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "IsPurchaseEnabled",
+    "PayanarssTypeId": "100000000000000000000000000000004",
+    "Attributes": [],
+    "Description": "Mandatory; default true for procured materials; controls purchasing eligibility."
+  },
+  {
+    "Id": "P2P000000000000000000185",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "IsInventoryTracked",
+    "PayanarssTypeId": "100000000000000000000000000000004",
+    "Attributes": [],
+    "Description": "Mandatory; determines inventory quantity tracking."
+  },
+  {
+    "Id": "P2P000000000000000000186",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "IsBatchTracked",
+    "PayanarssTypeId": "100000000000000000000000000000004",
+    "Attributes": [],
+    "Description": "Mandatory; when true, receipt and issue require batch/lot tracking."
+  },
+  {
+    "Id": "P2P000000000000000000187",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "IsSerialTracked",
+    "PayanarssTypeId": "100000000000000000000000000000004",
+    "Attributes": [],
+    "Description": "Mandatory; when true, serial capture is required."
+  },
+  {
+    "Id": "P2P000000000000000000188",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "ShelfLifeDays",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Optional; positive when expiry-controlled."
+  },
+  {
+    "Id": "P2P000000000000000000189",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MinimumOrderQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative; purchasing quantity must comply unless exception approved."
+  },
+  {
+    "Id": "P2P000000000000000000190",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "OrderMultiple",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; positive order increment when specified."
+  },
+  {
+    "Id": "P2P000000000000000000191",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "LeadTimeDays",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Optional; non-negative; used by MRP and delivery planning."
+  },
+  {
+    "Id": "P2P000000000000000000192",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "SafetyStockQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative; expressed in base UOM."
+  },
+  {
+    "Id": "P2P000000000000000000193",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "ReorderPointQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative; expressed in base UOM."
+  },
+  {
+    "Id": "P2P000000000000000000194",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "PreferredSupplierId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; must reference an approved supplier-material relationship."
+  },
+  {
+    "Id": "P2P000000000000000000195",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MaterialStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Draft, Active, OnHold, Obsolete, Inactive."
+  },
+  {
+    "Id": "P2P000000000000000000196",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "CreatedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated timestamp; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000197",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_CODE_UNIQUE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "MaterialCode must be unique within the configured company/item-numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000198",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_UOM_CONVERSION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "PurchaseUOMId must have an active conversion to BaseUOMId."
+  },
+  {
+    "Id": "P2P000000000000000000199",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_TRACKING",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Batch/serial tracking policy must be consistent across receipts, inventory and issues; both may be enabled only if supported."
+  },
+  {
+    "Id": "P2P000000000000000000200",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_SHELF_LIFE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "ShelfLifeDays must be positive for expiry-controlled materials."
+  },
+  {
+    "Id": "P2P000000000000000000201",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_PURCHASE_STATUS",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Only active and purchase-enabled materials may be added to new purchase indents or POs."
+  },
+  {
+    "Id": "P2P000000000000000000202",
+    "ParentId": "P2P000000000000000000175",
+    "Name": "MAT_ORDER_POLICY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "MinimumOrderQuantity and OrderMultiple must be enforced by procurement planning where configured."
+  },
+  {
+    "Id": "P2P000000000000000000203",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "PurchaseIndent",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Internal purchase requisition header requesting procurement of materials or services."
+  },
+  {
+    "Id": "P2P000000000000000000204",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "PurchaseIndentId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000205",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "IndentNumber",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; unique within company and numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000206",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "IndentDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; must fall within permitted financial/calendar period."
+  },
+  {
+    "Id": "P2P000000000000000000207",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "RequestedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; employee/user requesting procurement."
+  },
+  {
+    "Id": "P2P000000000000000000208",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "DepartmentId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid department/cost centre context."
+  },
+  {
+    "Id": "P2P000000000000000000209",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "PlantId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid requesting plant."
+  },
+  {
+    "Id": "P2P000000000000000000210",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "RequiredByDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; cannot precede IndentDate unless emergency/backdated policy permits."
+  },
+  {
+    "Id": "P2P000000000000000000211",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "IndentType",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Standard, Emergency, Project, Capital, Service, Subcontracting."
+  },
+  {
+    "Id": "P2P000000000000000000212",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "Priority",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Low, Normal, High, Critical."
+  },
+  {
+    "Id": "P2P000000000000000000213",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "Purpose",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; business justification for procurement."
+  },
+  {
+    "Id": "P2P000000000000000000214",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "ProjectId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; required for project-coded procurement."
+  },
+  {
+    "Id": "P2P000000000000000000215",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "CurrencyCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional at request stage; required when estimated values are entered."
+  },
+  {
+    "Id": "P2P000000000000000000216",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "EstimatedTotalAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from indent lines; used for approval routing."
+  },
+  {
+    "Id": "P2P000000000000000000217",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "IndentStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Draft, Submitted, PendingApproval, Approved, Rejected, PartiallyOrdered, FullyOrdered, Cancelled, Closed."
+  },
+  {
+    "Id": "P2P000000000000000000218",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "ApprovalWorkflowId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; configured workflow reference."
+  },
+  {
+    "Id": "P2P000000000000000000219",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "SubmittedBy",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; system-populated on submission; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000220",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "SubmittedDate",
+    "PayanarssTypeId": "100000000000000000000000000000012",
+    "Attributes": [],
+    "Description": "Optional; system-populated on submission; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000221",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "Remarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; internal notes."
+  },
+  {
+    "Id": "P2P000000000000000000222",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_NUMBER_UNIQUE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "IndentNumber must be unique within its numbering scope."
+  },
+  {
+    "Id": "P2P000000000000000000223",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_REQUIRED_DATE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequiredByDate must be on or after IndentDate unless an authorized exception is recorded."
+  },
+  {
+    "Id": "P2P000000000000000000224",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_MATERIAL_ACTIVE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Every material line must reference an active, purchase-enabled material."
+  },
+  {
+    "Id": "P2P000000000000000000225",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_QTY_POSITIVE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Requested quantities must be greater than zero and comply with UOM precision."
+  },
+  {
+    "Id": "P2P000000000000000000226",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_STOCK_CHECK",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Available stock, reservations, open purchase orders, open indents and expected receipts must be considered before approving new demand."
+  },
+  {
+    "Id": "P2P000000000000000000227",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_DUPLICATE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Potential duplicate active indent lines for the same material, plant, required date and purpose must be flagged; hard blocking is configurable."
+  },
+  {
+    "Id": "P2P000000000000000000228",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_APPROVAL_LIMIT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Approval routing must use configurable amount, department, project, priority and material-category thresholds."
+  },
+  {
+    "Id": "P2P000000000000000000229",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_CANCEL",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Cancelled or rejected indents must not generate purchase orders."
+  },
+  {
+    "Id": "P2P000000000000000000230",
+    "ParentId": "P2P000000000000000000203",
+    "Name": "INDENT_AMENDMENT_AUDIT",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Changes after submission/approval must trigger reapproval where material fields change and must preserve revision history."
+  },
+  {
+    "Id": "P2P000000000000000000231",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "PurchaseIndentLine",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Material/service request lines under a purchase indent; supports partial sourcing and PO conversion."
+  },
+  {
+    "Id": "P2P000000000000000000232",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "PurchaseIndentLineId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; system-generated primary identifier."
+  },
+  {
+    "Id": "P2P000000000000000000233",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "PurchaseIndentId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; parent PurchaseIndent reference."
+  },
+  {
+    "Id": "P2P000000000000000000234",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "LineNumber",
+    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Attributes": [],
+    "Description": "Mandatory; positive and unique within indent."
+  },
+  {
+    "Id": "P2P000000000000000000235",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "MaterialId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory for material procurement; service procurement may use ServiceId or controlled description."
+  },
+  {
+    "Id": "P2P000000000000000000236",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "MaterialCode",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from MaterialMaster where MaterialId is supplied."
+  },
+  {
+    "Id": "P2P000000000000000000237",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "MaterialName",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory snapshot from MaterialMaster or service description."
+  },
+  {
+    "Id": "P2P000000000000000000238",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "RequestedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Mandatory; greater than zero."
+  },
+  {
+    "Id": "P2P000000000000000000239",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "UOMId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid purchase/request UOM."
+  },
+  {
+    "Id": "P2P000000000000000000240",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "BaseQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated through active UOM conversion."
+  },
+  {
+    "Id": "P2P000000000000000000241",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "AvailableStockQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated snapshot from inventory at evaluation time; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000242",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "OpenPOQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated open PO quantity for the material/plant; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000243",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "OpenIndentQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated other approved open indent quantity; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000244",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "NetRequirementQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated according to planning policy after stock, reservations and expected receipts."
+  },
+  {
+    "Id": "P2P000000000000000000245",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "RequiredByDate",
+    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Attributes": [],
+    "Description": "Mandatory; defaults from header; may be overridden by line."
+  },
+  {
+    "Id": "P2P000000000000000000246",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "SuggestedSupplierId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; must be an approved supplier for the material."
+  },
+  {
+    "Id": "P2P000000000000000000247",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "EstimatedUnitRate",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Optional; non-negative estimated rate."
+  },
+  {
+    "Id": "P2P000000000000000000248",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "EstimatedLineAmount",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "Calculated from quantity and estimated rate."
+  },
+  {
+    "Id": "P2P000000000000000000249",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "PlantId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Mandatory; valid receiving/requesting plant."
+  },
+  {
+    "Id": "P2P000000000000000000250",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "WarehouseId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; valid warehouse belonging to plant."
+  },
+  {
+    "Id": "P2P000000000000000000251",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "ProjectId",
+    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Attributes": [],
+    "Description": "Optional; required for project-specific procurement."
+  },
+  {
+    "Id": "P2P000000000000000000252",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "LineStatus",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Mandatory; Open, Approved, PartiallyOrdered, FullyOrdered, Cancelled, Closed."
+  },
+  {
+    "Id": "P2P000000000000000000253",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "OrderedQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated from linked purchase order lines; read-only."
+  },
+  {
+    "Id": "P2P000000000000000000254",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "CancelledQuantity",
+    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Attributes": [],
+    "Description": "System-calculated or controlled cancellation quantity; cannot exceed requested quantity."
+  },
+  {
+    "Id": "P2P000000000000000000255",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "Remarks",
+    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Attributes": [],
+    "Description": "Optional; technical specification or procurement notes."
+  },
+  {
+    "Id": "P2P000000000000000000256",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_MATERIAL",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "MaterialId must reference an active purchase-enabled material; non-catalog procurement requires an approved non-catalog process."
+  },
+  {
+    "Id": "P2P000000000000000000257",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_QTY",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequestedQuantity must be greater than zero and comply with UOM precision and material order policy."
+  },
+  {
+    "Id": "P2P000000000000000000258",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_STOCK",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "Net requirement must consider available stock, allocated stock, reservations, open POs, expected receipts and safety stock according to MRP policy."
+  },
+  {
+    "Id": "P2P000000000000000000259",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_UOM",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "UOM conversion must exist and BaseQuantity must reconcile to RequestedQuantity."
+  },
+  {
+    "Id": "P2P000000000000000000260",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_PO_CONVERSION",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "PO conversion quantity across all linked POs must not exceed approved requested quantity plus authorized tolerance."
+  },
+  {
+    "Id": "P2P000000000000000000261",
+    "ParentId": "P2P000000000000000000231",
+    "Name": "INDENT_LINE_DATE",
+    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Attributes": [],
+    "Description": "RequiredByDate must be feasible against supplier lead time and procurement cycle time; exceptions require reason."
+  }
+]

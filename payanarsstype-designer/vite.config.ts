@@ -34,7 +34,7 @@ function saveTypesPlugin(): Plugin {
                         }
 
                         // Write combined types to main file
-                        const mainPath = path.resolve(__dirname, "public/data/VanakkamPayanarssTypes.json");
+                        const mainPath = path.resolve(__dirname, "public/data/PayanarssTypeScript.json");
                         const json = JSON.stringify(types, null, 2);
                         fs.writeFileSync(mainPath, json, "utf-8");
 
@@ -48,6 +48,19 @@ function saveTypesPlugin(): Plugin {
 
                         res.statusCode = 200;
                         res.setHeader("Content-Type", "application/json");
+
+                        res.setHeader(
+                        "Access-Control-Allow-Origin",
+                        "http://localhost:8080"
+                    );
+                    res.setHeader(
+                        "Access-Control-Allow-Methods",
+                        "GET, POST, PUT, DELETE, OPTIONS"
+                    );
+                    res.setHeader(
+                        "Access-Control-Allow-Headers",
+                        "Content-Type"
+                    );
                         res.end(JSON.stringify({ success: true, count: types.length }));
                     } catch (err) {
                         console.error("❌ Save failed:", err);

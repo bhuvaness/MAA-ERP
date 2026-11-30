@@ -16,20 +16,24 @@ export interface ValidationReport {
 
 async function saveToFile(types: PayanarssType[]): Promise<void> {
     try {
+        const cleanTypes = types.map(
+            ({ requiredFlags, alwaysOn, ...type }) => type
+        );
+
         const res = await fetch("/api/save-types", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ types }),
+            body: JSON.stringify({ types: cleanTypes }),
         });
+
         if (!res.ok) {
-            const err = await res.json();
-            console.error("Save failed:", err);
-        } else {
-            const result = await res.json();
-            console.log(`💾 Saved ${result.count} types to file`);
+            throw new Error(`Save failed: ${res.status}`);
         }
-    } catch (err) {
-        console.error("Save error:", err);
+
+        const result = await res.json();
+        console.log(`💾 Saved ${result.count} PayanarssTypes`);
+    } catch (error) {
+        console.error("Save error:", error);
     }
 }
 
@@ -114,7 +118,9 @@ export function usePayanarssTypes() {
 
                 if (saveTimeout.current) clearTimeout(saveTimeout.current);
                 saveTimeout.current = setTimeout(() => {
-                    saveToFile(next);
+                    saveToFile(next).catch((err) => {
+                        console.error("PayanarssType save error:", err);
+                    });
                 }, 500);
 
                 return next;
@@ -123,86 +129,62 @@ export function usePayanarssTypes() {
         []
     );
 
-    // ─── LOAD TYPES FROM JSON ───
+    // ─── LOAD TYPES FROM PARENT-SPECIFIC JSON FILES ───
 
     useEffect(() => {
+        let cancelled = false;
+
         const loadTypes = async () => {
             try {
-                const safeFetch = async (url: string): Promise<PayanarssType[]> => {
-                    try {
-                        const res = await fetch(url);
-                        if (!res.ok) {
-                            console.warn(`⚠️ ${url} returned ${res.status}`);
-                            return [];
-                        }
-                        const contentType = res.headers.get("content-type") || "";
-                        if (contentType.includes("text/html")) {
-                            console.warn(`⚠️ ${url} returned HTML instead of JSON — file may be missing`);
-                            return [];
-                        }
-                        const text = await res.text();
-                        if (!text.trim() || text.trim() === "[]") {
-                            console.warn(`⚠️ ${url} is empty`);
-                            return [];
-                        }
-                        return JSON.parse(text);
-                    } catch (err) {
-                        console.warn(`⚠️ Failed to load ${url}:`, err);
-                        return [];
-                    }
-                };
+                const res = await fetch("http://localhost:3001/api/load-types", {
+                    cache: "no-store",
+                });
 
-                const loaded = await safeFetch("/data/VanakkamPayanarssTypes.json");
-
-                // Deduplicate by Id — first occurrence wins
-                const idSet = new Set<string>();
-                const combined: PayanarssType[] = [];
-                for (const item of loaded) {
-                    if (!idSet.has(item.Id)) {
-                        idSet.add(item.Id);
-                        combined.push(item);
-                    }
+                if (!res.ok) {
+                    const result = await res.json().catch(() => ({}));
+                    throw new Error(result.error || `Load failed (${res.status})`);
                 }
+
+                const result: { types?: PayanarssType[] } = await res.json();
+                const loaded = Array.isArray(result.types) ? result.types : [];
+
+                // Deduplicate by Id — first occurrence wins.
+                const idSet = new Set<string>();
+                const combined = loaded.filter((item) => {
+                    if (idSet.has(item.Id)) return false;
+                    idSet.add(item.Id);
+                    return true;
+                });
 
                 if (combined.length === 0) {
-                    setError(
-                        "No types found. Check that public/data/VanakkamPayanarssTypes.json exists and contains valid JSON."
-                    );
-                    setLoading(false);
-                    return;
+                    throw new Error("No PayanarssType records found. Check public/data/PayanarssTypeScript.json.");
                 }
 
-                // Validate on load
                 const dupes = findDuplicateIds(combined);
-                if (dupes.length > 0) {
-                    console.warn(`⚠️ ${dupes.length} duplicate IDs detected on load`);
-                }
+                if (dupes.length) console.warn("Duplicate IDs detected:", dupes);
 
                 const circulars = findCircularRefs(combined);
-                if (circulars.length > 0) {
-                    console.warn(`⚠️ ${circulars.length} circular references detected on load`);
-                }
+                if (circulars.length) console.warn("Circular references detected:", circulars);
 
-                const allIds = new Set(combined.map((t) => t.Id));
+                const allIds = new Set(combined.map((item) => item.Id));
                 const orphans = combined.filter(
-                    (t) => t.Id !== t.ParentId && !allIds.has(t.ParentId)
+                    (item) => item.Id !== item.ParentId && !allIds.has(item.ParentId)
                 );
-                if (orphans.length > 0) {
-                    console.warn(
-                        `⚠️ ${orphans.length} orphan nodes detected on load:`,
-                        orphans.map((n) => `${n.Name} (ParentId: ${n.ParentId})`)
-                    );
+                if (orphans.length) {
+                    console.warn("Orphan nodes detected:", orphans.map((item) => `${item.Name} (ParentId: ${item.ParentId})`));
                 }
 
-                setTypes(combined);
-                setLoading(false);
+                if (!cancelled) setTypes(combined);
             } catch (err) {
                 console.error("Load failed:", err);
-                setError(err instanceof Error ? err.message : "Unknown error");
-                setLoading(false);
+                if (!cancelled) setError(err instanceof Error ? err.message : "Unknown error");
+            } finally {
+                if (!cancelled) setLoading(false);
             }
         };
+
         loadTypes();
+        return () => { cancelled = true; };
     }, []);
 
     // ─── BUILD TREE: pure Id → ParentId, only GroupType at root ───
@@ -232,7 +214,7 @@ export function usePayanarssTypes() {
                 parentId: string,
                 visited: Set<string>
             ): string | null => {
-                let current = parentId;
+                const current = parentId;
                 while (current) {
                     if (visited.has(current)) return null; // circular ref
                     visited.add(current);
@@ -269,21 +251,17 @@ export function usePayanarssTypes() {
                 }
             });
 
-            // Phase 4: Determine visible roots
-            // Only nodes with PayanarssTypeId === BusinessSolutions appear at root
-            const roots = items
-                .filter((t) => {
-                    const isTopLevel = t.Id === t.ParentId || !allIds.has(t.ParentId);
-                    if (!isTopLevel) return false;
-                    return t.PayanarssTypeId === ROOT_TYPE_IDS.BUSINESS_SOLUTIONS;
-                })
-                .map((t) => itemMap.get(t.Id)!)
-                .filter(Boolean);
+        // Phase 4: Determine visible roots
+        // Root nodes are identified by Id === ParentId
+        const roots = items
+            .filter((t) => t.Id === t.ParentId)
+            .map((t) => itemMap.get(t.Id)!)
+            .filter(Boolean);
 
-            return roots;
-        },
-        [expandedNodes, GROUP_TYPE_ID]
-    );
+        return roots;
+                },
+                [expandedNodes, GROUP_TYPE_ID]
+            );
 
     const tree = useMemo(() => buildTree(types), [types, buildTree]);
 
@@ -292,19 +270,15 @@ export function usePayanarssTypes() {
     const getChildren = useCallback(
         (parentId: string): PayanarssType[] => {
             if (!parentId) {
-                // Root level: only show BusinessSolutions types
-                const allIds = new Set(types.map((t) => t.Id));
-                return types.filter(
-                    (t) =>
-                        (t.Id === t.ParentId || !allIds.has(t.ParentId)) &&
-                        t.PayanarssTypeId === ROOT_TYPE_IDS.BUSINESS_SOLUTIONS
-                );
+                // Root level: load ALL root types
+                return types.filter((t) => t.Id === t.ParentId);
             }
+
             return types.filter(
                 (t) => t.ParentId === parentId && t.Id !== parentId
             );
         },
-        [types, GROUP_TYPE_ID]
+        [types]
     );
 
     const getTypeById = useCallback(
