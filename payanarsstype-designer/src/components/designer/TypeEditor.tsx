@@ -35,6 +35,7 @@ interface TypeEditorProps {
     onImportTypes?: (types: PayanarssType[]) => void;
     // Opens the Excel-style Table View for the current type
     onOpenTableView?: () => void;
+    onExportJsonHierarchy?: () => void;
 }
 
 interface EditingState {
@@ -253,6 +254,7 @@ export function TypeEditor({
     isTypeOf,
     onImportTypes,
     onOpenTableView,
+    onExportJsonHierarchy,
 }: TypeEditorProps) {
     const [editing, setEditing] = useState<EditingState | null>(null);
     const [typeSelectOpen, setTypeSelectOpen] = useState(false);
@@ -528,6 +530,16 @@ export function TypeEditor({
                                 : parentType ? "Embed to Pinecone" : "Embed All to Pinecone"}
                         </button>
 
+
+                        <button
+                            onClick={onExportJsonHierarchy}
+                            disabled={!parentType || !onExportJsonHierarchy}
+                            className="flex items-center gap-1 px-3 py-1.5 rounded text-xs font-medium
+                                       bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-50"
+                            title="Export selected type and all descendants at every level"
+                        >
+                            Export JSON Hierarchy
+                        </button>
                         {/* TABLE VIEW BUTTON */}
                         {onOpenTableView && parentType && (
                             <button

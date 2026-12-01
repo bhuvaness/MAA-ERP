@@ -285,6 +285,60 @@ const currentChildren = useMemo(() => {
         setTableViewOpen(true);
     }, [currentParent]);
 
+    const handleExportJsonHierarchy = useCallback(() => {
+    if (!currentParent) {
+        toast({
+            title: "Select a type first",
+            description: "Select a type to export its hierarchy.",
+        });
+        return;
+    }
+
+    const hierarchy: PayanarssType[] = [];
+    const visited = new Set<string>();
+
+    const collectRecursively = (parentId: string) => {
+        const children = types.filter(
+            (t) => t.ParentId === parentId && t.Id !== t.ParentId
+        );
+
+        for (const child of children) {
+            if (visited.has(child.Id)) continue;
+
+            visited.add(child.Id);
+            hierarchy.push(child);
+
+            collectRecursively(child.Id);
+        }
+    };
+
+    // Include selected parent first
+    hierarchy.push(currentParent);
+    visited.add(currentParent.Id);
+
+    // Include all descendants at every level
+    collectRecursively(currentParent.Id);
+
+    const blob = new Blob(
+        [JSON.stringify(hierarchy, null, 2)],
+        { type: "application/json" }
+    );
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = `${currentParent.Name}_Hierarchy.json`;
+    link.click();
+
+    URL.revokeObjectURL(url);
+
+    toast({
+        title: "Hierarchy Exported",
+        description: `Exported ${hierarchy.length} records across all levels.`,
+    });
+}, [currentParent, types]);
+
     // Navigate home
     const handleNavigateHome = useCallback(() => {
         setSelectedParentId(null);
@@ -354,6 +408,7 @@ const currentChildren = useMemo(() => {
                         onNavigateToChildren={handleNavigateToChildren}
                         isTypeOf={isTypeOf}
                         onOpenTableView={handleOpenTableView}
+                        onExportJsonHierarchy={handleExportJsonHierarchy}
                     />
 
                     {/* AI Prompt Bar - Fixed at bottom of main content */}
