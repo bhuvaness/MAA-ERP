@@ -9,6 +9,9 @@
     <BuildOutputFolder>$(MSBuildProjectDirectory)\dist</BuildOutputFolder>
   </PropertyGroup>
   <ItemGroup>
+    <Folder Include="ai-knowledge\data\" />
+    <Folder Include="ai-knowledge\output\" />
+    <Folder Include="ai-knowledge\scripts\" />
     <Folder Include="metadatass\" />
   </ItemGroup>
 </Project>
