@@ -9,6 +9,7 @@ import { AIPromptBar } from "./designer/AIPromptBar";
 import { TableView } from "./designer/TableView";
 import { Breadcrumb } from "./designer/Breadcrumb";
 import { toast } from "@/hooks/use-toast";
+import { collectInheritableColumns } from "@/utils/inheritance";
 import { generateTypes, GeneratedField, PayanarssTypeSummary } from "@/services/aiService";
 
 export function PayanarssTypeDesigner() {
@@ -110,6 +111,52 @@ const currentChildren = useMemo(() => {
             description: `New type "${newType.Name}" has been created.`,
         });
     }, [selectedParentId, addType]);
+
+    // Add every column of the selected base type (including the columns the base
+    // type inherits itself) to the table that inherits it. Triggered when a type is
+    // selected for a row under an "Inherit" node; derivedTypeId is the table that
+    // owns that Inherit node (e.g. BaseUser).
+    const handleAddInheritedFields = useCallback(
+        (baseTypeId: string, derivedTypeId: string) => {
+            const baseFields = collectInheritableColumns(baseTypeId, types);
+
+            const existingNames = new Set(
+                types
+                    .filter(
+                        (type) =>
+                            type.ParentId === derivedTypeId &&
+                            type.Id !== derivedTypeId
+                    )
+                    .map((type) => type.Name.trim().toLowerCase())
+            );
+
+            let addedCount = 0;
+
+            for (const field of baseFields) {
+                const normalizedName = field.Name.trim().toLowerCase();
+
+                if (existingNames.has(normalizedName)) {
+                    continue;
+                }
+
+                addType(derivedTypeId, field.Name, {
+                    description: field.Description || undefined,
+                    payanarssTypeId: field.PayanarssTypeId,
+                });
+
+                existingNames.add(normalizedName);
+                addedCount++;
+            }
+
+            if (addedCount > 0) {
+                toast({
+                    title: "Inherited Fields Added",
+                    description: `${addedCount} column${addedCount === 1 ? "" : "s"} from "${getTypeName(baseTypeId)}" added to "${getTypeName(derivedTypeId)}".`,
+                });
+            }
+        },
+        [types, addType, getTypeName]
+    );
 
     // Handle editing type
     const handleEditType = useCallback(
@@ -401,6 +448,7 @@ const currentChildren = useMemo(() => {
                         selectableTypes={selectableTypes}
                         getTypeName={getTypeName}
                         onAddType={handleAddType}
+                        onAddInheritedFields={handleAddInheritedFields}
                         onEditType={handleEditType}
                         onDeleteType={handleDeleteType}
                         onImportTypes={handleImportTypes}

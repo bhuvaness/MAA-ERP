@@ -9,9 +9,13 @@ export function Header({ onNavigateHome }: HeaderProps) {
   return (
     <header className="header-gradient text-primary-foreground px-6 py-4 shadow-lg flex items-center justify-between shrink-0">
       <div className="flex items-center gap-3">
-        <Brain className="w-6 h-6" />
+        <img
+          src="/company-logo.png"
+          alt="Payanar Tec Knowledges"
+          className="w-8 h-8 object-contain"
+        />
         <h1 className="text-xl font-semibold tracking-tight">
-          Payanarss Type Designer
+          Payanarss Type Script
         </h1>
       </div>
 

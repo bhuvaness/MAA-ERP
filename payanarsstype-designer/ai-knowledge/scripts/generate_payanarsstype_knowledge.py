@@ -29,13 +29,55 @@ def clean(value):
 
 
 def main():
+    import argparse
+    from pathlib import Path
+
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", required=True, help="Path to source PayanarssType JSON")
-    parser.add_argument("--output", default="PayanarssType_Knowledge.jsonl")
+
+    # Automatically identify the ai-knowledge project directory
+    SCRIPT_DIR = Path(__file__).resolve().parent
+
+    BASE_DIR = (
+        SCRIPT_DIR.parent
+        if SCRIPT_DIR.name.lower() == "scripts"
+        else SCRIPT_DIR
+    )
+
+    parser.add_argument(
+        "--input",
+        default=str(BASE_DIR / "data" / "PayanarssTypeScript.json"),
+        help="Path to source PayanarssType JSON"
+    )
+
+    parser.add_argument(
+        "--output",
+        default=str(BASE_DIR / "output" / "PayanarssType_Knowledge.jsonl"),
+        help="Path to output knowledge JSONL"
+    )
+
     args = parser.parse_args()
 
-    source_path = Path(args.input)
-    output_path = Path(args.output)
+    source_path = Path(args.input).resolve()
+    output_path = Path(args.output).resolve()
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    if not source_path.is_file():
+        raise FileNotFoundError(f"Input JSON file not found: {source_path}")
+
+    print(f"Input file : {source_path}")
+    print(f"Output file: {output_path}")
+
+    # Ensure output directory exists
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    # Validate input file
+    if not source_path.is_file():
+        raise FileNotFoundError(f"Input JSON file not found: {source_path}")
+
+    print(f"Input file : {source_path}")
+    print(f"Output file: {output_path}")
+
     records = json.loads(source_path.read_text(encoding="utf-8"))
     if not isinstance(records, list):
         raise ValueError("Expected the source JSON root to be an array of records.")

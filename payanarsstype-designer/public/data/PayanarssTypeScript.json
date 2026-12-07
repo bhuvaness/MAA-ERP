@@ -1584,2091 +1584,275 @@
     "Description": "Coordinates the customer-demand-to-procurement planning flow for VIKI WORKS. It brings together customer requests for quotation, confirmed sales orders, monthly demand schedules, production planning, material master data and purchase indenting so commercial demand can be translated into material requirements and purchasing actions."
   },
   {
-    "Id": "P2P000000000000000000001",
+    "Id": "mx7g41c7gxyjoh1zih",
     "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "CustomerRFQ",
+    "Name": "UOM",
     "PayanarssTypeId": "100000000000000000000000000000027",
     "Attributes": [],
-    "Description": "Records an incoming customer's request for quotation, including the customer, requested products, quantities, commercial terms, delivery expectations and response deadline. It provides the sales team with a controlled record from which to prepare and track a quotation."
+    "Description": "Unit of measurement"
   },
   {
-    "Id": "P2P000000000000000000002",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQId",
+    "Id": "mx7g4gt1908qi1mb8oq",
+    "ParentId": "mx7g41c7gxyjoh1zih",
+    "Name": "Id",
     "PayanarssTypeId": "100000000000000000000000000000014",
     "Attributes": [],
-    "Description": "Identifies the RFQ record so its header, requested items, quotation activity and follow-up correspondence can be linked reliably."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000003",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQNumber",
+    "Id": "mx7g4twgctu5x520vnl",
+    "ParentId": "mx7g41c7gxyjoh1zih",
+    "Name": "Code",
     "PayanarssTypeId": "100000000000000000000000000000002",
     "Attributes": [],
-    "Description": "Provides the business-facing reference used by customers and employees to identify, search for and discuss a request for quotation."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000004",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Id": "mx7g53y2wfio89x4rc",
+    "ParentId": "mx7g41c7gxyjoh1zih",
+    "Name": "Name",
+    "PayanarssTypeId": "100000000000000000000000000000002",
     "Attributes": [],
-    "Description": "Records when the customer's quotation request was received or formally registered, supporting response-time measurement and commercial chronology."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000005",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CustomerId",
+    "Id": "mx8sb8l68mddtzno49",
+    "ParentId": "mx0aixhmr2w20kty7qd",
+    "Name": "Material",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "Material master. Raw materials are saved."
+  },
+  {
+    "Id": "mx8sez9lcm9eieprq7k",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "Inherits",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": "Inherits unique identifier table and audit fields table."
+  },
+  {
+    "Id": "mx8shckidiap32i4qx5",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "UniqueIdentifierTable",
+    "PayanarssTypeId": "100000000000000000000000000000027",
+    "Attributes": [],
+    "Description": "This table has a unique Id."
+  },
+  {
+    "Id": "mx8sizpwhzsv67vgt27",
+    "ParentId": "mx8shckidiap32i4qx5",
+    "Name": "Id",
     "PayanarssTypeId": "100000000000000000000000000000014",
     "Attributes": [],
-    "Description": "Links the RFQ to the customer account whose requirements, commercial profile and contact information are relevant to the request."
+    "Description": "Unique identifier table."
   },
   {
-    "Id": "P2P000000000000000000006",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CustomerName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Id": "mx8sr9kqqhbipo1e47m",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "AuditControlTable",
+    "PayanarssTypeId": "100000000000000000000000000000027",
     "Attributes": [],
-    "Description": "Displays the customer name associated with the request, making the RFQ understandable in worklists, reports and printed documents."
+    "Description": "Contains audit control fields."
   },
   {
-    "Id": "P2P000000000000000000007",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "BillingAddressId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the customer's billing address proposed for the commercial response and any subsequent order documentation."
-  },
-  {
-    "Id": "P2P000000000000000000008",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "ShippingAddressId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the destination address relevant to estimating delivery feasibility, freight and fulfilment commitments."
-  },
-  {
-    "Id": "P2P000000000000000000009",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CustomerTaxRegistrationNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures the customer's tax registration reference needed to assess the applicable tax treatment and prepare compliant commercial documents."
-  },
-  {
-    "Id": "P2P000000000000000000010",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CurrencyCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Defines the currency in which requested prices and the resulting quotation or order values are expressed."
-  },
-  {
-    "Id": "P2P000000000000000000011",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RequestedDeliveryDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Communicates the date by which the customer expects the requested goods or services, supporting feasibility and capacity planning."
-  },
-  {
-    "Id": "P2P000000000000000000012",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "ResponseDueDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Defines the date by which the business is expected to respond to the RFQ, helping sales teams prioritize quotation preparation."
-  },
-  {
-    "Id": "P2P000000000000000000013",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "PaymentTermsId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "References the proposed payment arrangement used to evaluate the commercial offer, such as credit period, milestones or advance payment."
-  },
-  {
-    "Id": "P2P000000000000000000014",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "DeliveryNotes",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Stores customer-provided delivery instructions, site constraints or handling information relevant to preparing and fulfilling the offer."
-  },
-  {
-    "Id": "P2P000000000000000000015",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Shows the current business stage of the request so users can distinguish requests being prepared, submitted, quoted, closed or cancelled."
-  },
-  {
-    "Id": "P2P000000000000000000016",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "Remarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures additional commercial context, clarifications and internal notes that are not represented by the structured RFQ fields."
-  },
-  {
-    "Id": "P2P000000000000000000017",
-    "ParentId": "P2P000000000000000000001",
+    "Id": "mx8ss3xxkby3kosy42n",
+    "ParentId": "mx8sr9kqqhbipo1e47m",
     "Name": "CreatedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Identifies the user who registered the RFQ, supporting ownership, enquiry handling and operational traceability."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000018",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CreatedDate",
-    "PayanarssTypeId": "100000000000000000000000000000012",
-    "Attributes": [],
-    "Description": "Records when the RFQ entered the system, supporting audit history and turnaround-time reporting."
-  },
-  {
-    "Id": "P2P000000000000000000019",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "ModifiedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Identifies the user responsible for the latest change to the RFQ, helping teams trace updates and resolve questions."
-  },
-  {
-    "Id": "P2P000000000000000000020",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "ModifiedDate",
-    "PayanarssTypeId": "100000000000000000000000000000012",
-    "Attributes": [],
-    "Description": "Records when the RFQ was last changed, allowing users to understand the freshness of the request information."
-  },
-  {
-    "Id": "P2P000000000000000000021",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQ_CUSTOMER_ACTIVE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Customer Active: Customer must exist and be active on submission; inactive customers may be retained for historical viewing only. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000022",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQ_DUE_DATE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Due Date: ResponseDueDate must be greater than or equal to RFQDate; expired RFQs cannot be newly quoted without authorized reopening. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000023",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQ_STATUS_TRANSITION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Status Transition: Only permitted status transitions are allowed; submitted RFQs require controlled amendment and audit history. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000024",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "RFQ_TAX_ID",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Tax Id: Customer tax registration must be validated against the applicable country/jurisdiction rules when tax applicability requires it. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000025",
-    "ParentId": "P2P000000000000000000001",
-    "Name": "CustomerRFQLine",
+    "Id": "mx8ssslxuxrq38dw7jl",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "BaseUser",
     "PayanarssTypeId": "100000000000000000000000000000027",
     "Attributes": [],
-    "Description": "Stores each product or service requested in a customer RFQ, including its description, requested quantity, unit of measure, target price and delivery requirement. These lines form the detailed scope used by the sales team to prepare a quotation."
+    "Description": "This is a table where all users are saved."
   },
   {
-    "Id": "P2P000000000000000000026",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RFQLineId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies an individual requested item so it can be updated, discussed and traced independently within the RFQ."
-  },
-  {
-    "Id": "P2P000000000000000000027",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RFQId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the RFQ record so its header, requested items, quotation activity and follow-up correspondence can be linked reliably."
-  },
-  {
-    "Id": "P2P000000000000000000028",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "LineNumber",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Provides the sequence reference for an item in the RFQ, preserving the order shown in customer documents and discussions."
-  },
-  {
-    "Id": "P2P000000000000000000029",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "ProductId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the requested item to the product or service master when the customer request matches a catalog entry."
-  },
-  {
-    "Id": "P2P000000000000000000030",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "ProductCode",
+    "Id": "mx8suwcpbx6b62quce",
+    "ParentId": "mx8ssslxuxrq38dw7jl",
+    "Name": "Name",
     "PayanarssTypeId": "100000000000000000000000000000002",
     "Attributes": [],
-    "Description": "Displays the recognized product reference used by sales, engineering, planning and purchasing to identify the requested item."
+    "Description": "This is name field."
   },
   {
-    "Id": "P2P000000000000000000031",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "ProductName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Id": "mx8vhc4ao0jpsmd9lmk",
+    "ParentId": "mx8ssslxuxrq38dw7jl",
+    "Name": "Inherits",
+    "PayanarssTypeId": "100000000000000000000000000000035",
     "Attributes": [],
-    "Description": "Provides the human-readable name of the requested product or service for quotation preparation and customer communication."
+    "Description": "Inherits UniqueIdentifier"
   },
   {
-    "Id": "P2P000000000000000000032",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "ProductDescription",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Id": "mx8wrhfm43n8g77chsj",
+    "ParentId": "mx8vhc4ao0jpsmd9lmk",
+    "Name": "Inherits Uniqueidentifier.Id",
+    "PayanarssTypeId": "mx8shckidiap32i4qx5",
     "Attributes": [],
-    "Description": "Explains the requested item where a standard catalog product is unavailable or the customer's specification needs additional detail."
+    "Description": "Inherits unique identifier Id"
   },
   {
-    "Id": "P2P000000000000000000033",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RequestedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records how many units the customer is asking the business to quote, forming the basis for pricing and supply feasibility."
-  },
-  {
-    "Id": "P2P000000000000000000034",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "UOMId",
+    "Id": "mxcvlgytsk9wivbo1nq",
+    "ParentId": "mx8ssslxuxrq38dw7jl",
+    "Name": "Id",
     "PayanarssTypeId": "100000000000000000000000000000014",
     "Attributes": [],
-    "Description": "Identifies the unit in which the requested quantity is expressed so pricing, conversion and fulfilment use a consistent measurement."
+    "Description": "Unique identifier table."
   },
   {
-    "Id": "P2P000000000000000000035",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "TargetUnitPrice",
-    "PayanarssTypeId": "100000000000000000000000000000007",
+    "Id": "mxcvruv8wuuc8ansn1",
+    "ParentId": "mx8sr9kqqhbipo1e47m",
+    "Name": "CreatedDateTime",
+    "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Captures an indicative price supplied or expected by the customer, giving sales users a reference during commercial evaluation."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000036",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RequiredDeliveryDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
+    "Id": "mxcvsemxo1vxyvbxc8e",
+    "ParentId": "mx8sr9kqqhbipo1e47m",
+    "Name": "UpdateBy",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Specifies the requested delivery date for this particular RFQ item when different items have different delivery expectations."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000037",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "DeliveryLocationId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Id": "mxcvsxz2y5jylst55wq",
+    "ParentId": "mx8sr9kqqhbipo1e47m",
+    "Name": "UpdateTime",
+    "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Identifies the delivery site for the line item when the destination differs by product or shipment."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000038",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "LineRemarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Id": "mxcvtoyeoeyh8c8a24n",
+    "ParentId": "100000000000000000000000000000010",
+    "Name": "Now",
+    "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Stores item-specific specifications, clarifications or delivery notes that apply only to this requested product."
+    "Description": "Returns the current Date and Time"
   },
   {
-    "Id": "P2P000000000000000000039",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RFQ_LINE_QUANTITY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Line Quantity: RequestedQuantity must be greater than zero and use the configured decimal precision for its UOM. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000040",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RFQ_LINE_PRODUCT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Line Product: ProductId must reference an active sellable product when supplied; free-text lines require ProductDescription. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000041",
-    "ParentId": "P2P000000000000000000025",
-    "Name": "RFQ_LINE_NUMBER",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Rfq Line Number: LineNumber must be unique within the RFQ. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000042",
-    "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "CustomerSalesOrder",
+    "Id": "mxcvxhz8fs8emknlqbw",
+    "ParentId": "100000000000000000000000000000027",
+    "Name": "BaseTable",
     "PayanarssTypeId": "100000000000000000000000000000027",
     "Attributes": [],
-    "Description": "Represents a customer's confirmed order commitment. It captures customer and delivery details, commercial terms, currency, order-level charges, taxes, totals and order status so the organization can coordinate fulfilment, invoicing and delivery."
+    "Description": "This is a base table for all our business tables."
   },
   {
-    "Id": "P2P000000000000000000043",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SalesOrderId",
+    "Id": "mxcvzdq3gsfn7hdywm",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
+    "Name": "Inherits",
+    "PayanarssTypeId": "100000000000000000000000000000035",
+    "Attributes": [],
+    "Description": null
+  },
+  {
+    "Id": "mxd6634xwr7ghlgirh",
+    "ParentId": "mxcvzdq3gsfn7hdywm",
+    "Name": "InheritUniqueIdentifier",
+    "PayanarssTypeId": "mx8shckidiap32i4qx5",
+    "Attributes": [],
+    "Description": "Inherit UniqueIdentifier table"
+  },
+  {
+    "Id": "mxd66rrpsjymdrh3ao",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
+    "Name": "Id",
     "PayanarssTypeId": "100000000000000000000000000000014",
     "Attributes": [],
-    "Description": "Identifies the customer sales order and connects its header information with all associated order lines and fulfilment activity."
+    "Description": "Unique identifier table."
   },
   {
-    "Id": "P2P000000000000000000044",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SalesOrderNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "Id": "mxd66xtet7kk4sodor",
+    "ParentId": "mxcvzdq3gsfn7hdywm",
+    "Name": "InheritAuditControl",
+    "PayanarssTypeId": "mx8sr9kqqhbipo1e47m",
     "Attributes": [],
-    "Description": "Provides the business reference used to identify the confirmed customer order in customer communication and internal operations."
+    "Description": "Inherit the AuditControl table."
   },
   {
-    "Id": "P2P000000000000000000045",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SalesOrderDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Records the date the customer order was accepted or entered, establishing the commercial and operational start point."
-  },
-  {
-    "Id": "P2P000000000000000000046",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CustomerId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the RFQ to the customer account whose requirements, commercial profile and contact information are relevant to the request."
-  },
-  {
-    "Id": "P2P000000000000000000047",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CustomerName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Displays the customer name associated with the request, making the RFQ understandable in worklists, reports and printed documents."
-  },
-  {
-    "Id": "P2P000000000000000000048",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "BillingAddressId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the customer's billing address proposed for the commercial response and any subsequent order documentation."
-  },
-  {
-    "Id": "P2P000000000000000000049",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "ShippingAddressId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the destination address relevant to estimating delivery feasibility, freight and fulfilment commitments."
-  },
-  {
-    "Id": "P2P000000000000000000050",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CustomerTaxIdentificationNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Stores the customer's tax registration identifier used for tax determination, invoicing and statutory reporting."
-  },
-  {
-    "Id": "P2P000000000000000000051",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CurrencyCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Defines the currency in which requested prices and the resulting quotation or order values are expressed."
-  },
-  {
-    "Id": "P2P000000000000000000052",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "ExchangeRate",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the conversion rate applied when the order currency differs from the company's base currency, supporting consistent accounting valuation."
-  },
-  {
-    "Id": "P2P000000000000000000053",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "PaymentTermsId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "References the proposed payment arrangement used to evaluate the commercial offer, such as credit period, milestones or advance payment."
-  },
-  {
-    "Id": "P2P000000000000000000054",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "RequestedDeliveryDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Communicates the date by which the customer expects the requested goods or services, supporting feasibility and capacity planning."
-  },
-  {
-    "Id": "P2P000000000000000000055",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "OrderStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Indicates the order's current fulfilment and commercial stage, helping teams coordinate approval, production, dispatch, completion or cancellation."
-  },
-  {
-    "Id": "P2P000000000000000000056",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SubtotalAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the aggregate value of order lines before order-level discounts, taxes and additional charges."
-  },
-  {
-    "Id": "P2P000000000000000000057",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "DiscountAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Stores the monetary discount allocated to the order line and used to calculate its net selling value."
-  },
-  {
-    "Id": "P2P000000000000000000058",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "TaxAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the total tax calculated for the order based on applicable tax codes, rates and taxable values."
-  },
-  {
-    "Id": "P2P000000000000000000059",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "AdditionalChargesAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Captures freight, handling or other order-level charges that contribute to the customer's payable amount."
-  },
-  {
-    "Id": "P2P000000000000000000060",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "NetAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the order value after discounts and before the final tax and gross-value presentation, according to the configured pricing model."
-  },
-  {
-    "Id": "P2P000000000000000000061",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "GrossAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the final order amount payable by the customer after applicable discounts, taxes and additional charges."
-  },
-  {
-    "Id": "P2P000000000000000000062",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CustomerReference",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Stores the customer's own purchase reference or enquiry reference so the order can be reconciled with their records."
-  },
-  {
-    "Id": "P2P000000000000000000063",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "Remarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures additional commercial context, clarifications and internal notes that are not represented by the structured RFQ fields."
-  },
-  {
-    "Id": "P2P000000000000000000064",
-    "ParentId": "P2P000000000000000000042",
+    "Id": "mxd680h0hkrxi1nmjnp",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
     "Name": "CreatedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Identifies the user who registered the RFQ, supporting ownership, enquiry handling and operational traceability."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000065",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CreatedDate",
+    "Id": "mxd680h0ljrlypu96u",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
+    "Name": "CreatedDateTime",
     "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Records when the RFQ entered the system, supporting audit history and turnaround-time reporting."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000066",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SO_CUSTOMER_VALID",
-    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Id": "mxd680h05a5b9evcg6v",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
+    "Name": "UpdateBy",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Business control for So Customer Valid: Customer must be valid for the order date and permitted for sales. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000067",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SO_NUMBER_UNIQUE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Number Unique: SalesOrderNumber must be unique within its configured numbering scope. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000068",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SO_LINE_TOTALS",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Totals: Header totals must equal the sum of line totals and document-level adjustments using configured rounding rules. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000069",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SO_PERIOD_OPEN",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Period Open: Order posting/approval must comply with financial-period controls when the order creates accounting impact. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000070",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "SO_APPROVAL",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Approval: Order approval is required according to configurable customer, value, margin and credit-control thresholds. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000071",
-    "ParentId": "P2P000000000000000000042",
-    "Name": "CustomerSalesOrderLine",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Stores the individual products or services included in a customer sales order, together with ordered quantities, pricing, discounts, taxes, delivery dates and fulfilment progress. It provides the line-level basis for inventory allocation, production demand, dispatch and invoicing."
-  },
-  {
-    "Id": "P2P000000000000000000072",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SalesOrderLineId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies an individual order item for pricing, production, delivery, invoicing and fulfilment tracking."
-  },
-  {
-    "Id": "P2P000000000000000000073",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SalesOrderId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the customer sales order and connects its header information with all associated order lines and fulfilment activity."
-  },
-  {
-    "Id": "P2P000000000000000000074",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "LineNumber",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Provides the sequence reference for an item in the RFQ, preserving the order shown in customer documents and discussions."
-  },
-  {
-    "Id": "P2P000000000000000000075",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "ProductId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the requested item to the product or service master when the customer request matches a catalog entry."
-  },
-  {
-    "Id": "P2P000000000000000000076",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "ProductCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Displays the recognized product reference used by sales, engineering, planning and purchasing to identify the requested item."
-  },
-  {
-    "Id": "P2P000000000000000000077",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "ProductName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the human-readable name of the requested product or service for quotation preparation and customer communication."
-  },
-  {
-    "Id": "P2P000000000000000000078",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "Description",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Supports the CustomerSalesOrderLine business record by capturing or evaluating description. Order-specific specification"
-  },
-  {
-    "Id": "P2P000000000000000000079",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "OrderedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the quantity the business has committed to supply for this order line."
-  },
-  {
-    "Id": "P2P000000000000000000080",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "UOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the unit in which the requested quantity is expressed so pricing, conversion and fulfilment use a consistent measurement."
-  },
-  {
-    "Id": "P2P000000000000000000081",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "BaseQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Stores the order quantity converted to the product's base unit, allowing inventory and planning quantities to be compared consistently."
-  },
-  {
-    "Id": "P2P000000000000000000082",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "UnitRate",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the agreed selling rate for one unit of the item in the order currency and selected unit of measure."
-  },
-  {
-    "Id": "P2P000000000000000000083",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "DiscountPercent",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Captures the percentage reduction agreed for the line, supporting transparent calculation of the discounted selling value."
-  },
-  {
-    "Id": "P2P000000000000000000084",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "DiscountAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Stores the monetary discount allocated to the order line and used to calculate its net selling value."
-  },
-  {
-    "Id": "P2P000000000000000000085",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "TaxCodeId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "References the tax treatment applicable to the order line, allowing the system to determine the correct tax calculation."
-  },
-  {
-    "Id": "P2P000000000000000000086",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "TaxPercent",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the tax percentage applied to the line for calculation display and audit of the resulting tax amount."
-  },
-  {
-    "Id": "P2P000000000000000000087",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "TaxAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the total tax calculated for the order based on applicable tax codes, rates and taxable values."
-  },
-  {
-    "Id": "P2P000000000000000000088",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "LineNetAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the line's value after its discount and before tax, forming part of the order subtotal."
-  },
-  {
-    "Id": "P2P000000000000000000089",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "LineGrossAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the final value of the line after discount and applicable tax."
-  },
-  {
-    "Id": "P2P000000000000000000090",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "RequestedDeliveryDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Communicates the date by which the customer expects the requested goods or services, supporting feasibility and capacity planning."
-  },
-  {
-    "Id": "P2P000000000000000000091",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "WarehouseId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the warehouse expected to supply or fulfil the ordered item, supporting stock allocation and dispatch planning."
-  },
-  {
-    "Id": "P2P000000000000000000092",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "DeliveredQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Tracks the quantity already delivered against the order line so users can monitor fulfilment progress."
-  },
-  {
-    "Id": "P2P000000000000000000093",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "OpenQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Shows the remaining quantity still to be delivered after accounting for completed deliveries."
-  },
-  {
-    "Id": "P2P000000000000000000094",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "LineStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Indicates the procurement progress of the individual requested material, including pending, approved, ordered, partially fulfilled or closed."
-  },
-  {
-    "Id": "P2P000000000000000000095",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_QTY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Qty: OrderedQuantity must be greater than zero; fulfilled quantity cannot exceed ordered quantity except authorized over-delivery tolerance. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000096",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_PRODUCT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Product: Product must be active and sellable on SalesOrderDate. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000097",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_UOM",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Uom: UOM conversion must exist and produce a valid BaseQuantity. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000098",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_PRICE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Price: UnitRate and discounts must satisfy customer price-list, contract and margin controls. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000099",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_TAX",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Tax: Tax must be calculated from effective tax configuration; stored tax values must retain calculation trace. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000100",
-    "ParentId": "P2P000000000000000000071",
-    "Name": "SO_LINE_OPEN_QTY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for So Line Open Qty: OpenQuantity = OrderedQuantity - CancelledQuantity - DeliveredQuantity; negative open quantity is prohibited. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000101",
-    "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "CustomerMonthlyRequirement",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Captures a customer's month-wise demand schedule, including the planning period, schedule version, schedule type, source reference and status. It allows the business to distinguish firm demand from forecast demand and use customer schedules for production and material planning."
-  },
-  {
-    "Id": "P2P000000000000000000102",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "MonthlyRequirementId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the customer monthly demand schedule and links its header details to the product-wise requirement lines."
-  },
-  {
-    "Id": "P2P000000000000000000103",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "RequirementNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the business reference used to identify a customer's monthly requirement schedule in planning and customer discussions."
-  },
-  {
-    "Id": "P2P000000000000000000104",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "CustomerId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the RFQ to the customer account whose requirements, commercial profile and contact information are relevant to the request."
-  },
-  {
-    "Id": "P2P000000000000000000105",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "RequirementMonth",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Identifies the calendar month to which the customer's demand schedule applies."
-  },
-  {
-    "Id": "P2P000000000000000000106",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "RequirementYear",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Identifies the calendar year for the monthly demand schedule, distinguishing schedules for the same month across years."
-  },
-  {
-    "Id": "P2P000000000000000000107",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "ScheduleDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Records when the customer schedule was issued, received or registered for planning and revision tracking."
-  },
-  {
-    "Id": "P2P000000000000000000108",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "ScheduleVersion",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Distinguishes successive revisions of the customer's schedule so planners can identify the current demand picture and compare changes."
-  },
-  {
-    "Id": "P2P000000000000000000109",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "ScheduleType",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Classifies the schedule as a forecast, firm commitment or another agreed demand category, informing how it is used in planning."
-  },
-  {
-    "Id": "P2P000000000000000000110",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "CurrencyCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Defines the currency in which requested prices and the resulting quotation or order values are expressed."
-  },
-  {
-    "Id": "P2P000000000000000000111",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "SourceReference",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Stores the customer's document number, EDI reference or other originating reference for reconciliation with the source schedule."
-  },
-  {
-    "Id": "P2P000000000000000000112",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "ScheduleStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Indicates whether the demand schedule is being prepared, active, superseded, closed or otherwise unavailable for planning."
-  },
-  {
-    "Id": "P2P000000000000000000113",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "CreatedDate",
+    "Id": "mxd680h0rg7oxx8t0qb",
+    "ParentId": "mxcvxhz8fs8emknlqbw",
+    "Name": "UpdateTime",
     "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Records when the RFQ entered the system, supporting audit history and turnaround-time reporting."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000114",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "MR_MONTH_YEAR",
-    "PayanarssTypeId": "100000000000000000000000000000045",
+    "Id": "mxd6f03q13skxxfjsok",
+    "ParentId": "mx8sez9lcm9eieprq7k",
+    "Name": "InheritBaseTable",
+    "PayanarssTypeId": "mxcvxhz8fs8emknlqbw",
     "Attributes": [],
-    "Description": "Business control for Mr Month Year: RequirementMonth must be 1–12 and RequirementYear must be valid. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
+    "Description": "Inherit base table"
   },
   {
-    "Id": "P2P000000000000000000115",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "MR_VERSION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Version: A revised customer schedule must create a new version or controlled revision; prior versions remain auditable. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000116",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "MR_CUSTOMER",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Customer: Customer must be active or historically valid for the schedule period. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000117",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "MR_FIRM_FORECAST",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Firm Forecast: Firm and forecast quantities must remain distinguishable; planning consumption rules must be configurable. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000118",
-    "ParentId": "P2P000000000000000000101",
-    "Name": "CustomerMonthlyRequirementLine",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Stores the product-wise quantities and delivery dates within a customer's monthly requirement. It separates firm and forecast quantities and tracks consumed demand so planning teams can compare scheduled demand with orders and actual fulfilment."
-  },
-  {
-    "Id": "P2P000000000000000000119",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "RequirementLineId",
+    "Id": "mxd6fte8ztjjqrszp6j",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "Id",
     "PayanarssTypeId": "100000000000000000000000000000014",
     "Attributes": [],
-    "Description": "Identifies a product-level demand entry within a monthly requirement schedule."
+    "Description": "Unique identifier table."
   },
   {
-    "Id": "P2P000000000000000000120",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "MonthlyRequirementId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
+    "Id": "mxd6fte8335lolsqfd9",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "CreatedBy",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Identifies the customer monthly demand schedule and links its header details to the product-wise requirement lines."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000121",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "LineNumber",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Provides the sequence reference for an item in the RFQ, preserving the order shown in customer documents and discussions."
-  },
-  {
-    "Id": "P2P000000000000000000122",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ProductId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the requested item to the product or service master when the customer request matches a catalog entry."
-  },
-  {
-    "Id": "P2P000000000000000000123",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ProductCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Displays the recognized product reference used by sales, engineering, planning and purchasing to identify the requested item."
-  },
-  {
-    "Id": "P2P000000000000000000124",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ProductName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the human-readable name of the requested product or service for quotation preparation and customer communication."
-  },
-  {
-    "Id": "P2P000000000000000000125",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "RequiredQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the total quantity the customer expects for the product and requirement period."
-  },
-  {
-    "Id": "P2P000000000000000000126",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "UOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the unit in which the requested quantity is expressed so pricing, conversion and fulfilment use a consistent measurement."
-  },
-  {
-    "Id": "P2P000000000000000000127",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "RequirementDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Specifies the date on which the customer expects the scheduled quantity, supporting time-phased production and delivery planning."
-  },
-  {
-    "Id": "P2P000000000000000000128",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ShipToLocationId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the destination to which the scheduled product quantity is expected to be delivered."
-  },
-  {
-    "Id": "P2P000000000000000000129",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "FirmQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the portion of scheduled demand treated as a confirmed customer commitment for operational planning."
-  },
-  {
-    "Id": "P2P000000000000000000130",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ForecastQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the anticipated but not yet firm portion of customer demand, supporting forward-looking capacity and material planning."
-  },
-  {
-    "Id": "P2P000000000000000000131",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "ConsumedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Tracks the portion of scheduled demand already covered by fulfilled or otherwise recognized transactions, preventing duplicate planning."
-  },
-  {
-    "Id": "P2P000000000000000000132",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "LineRemarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Stores item-specific specifications, clarifications or delivery notes that apply only to this requested product."
-  },
-  {
-    "Id": "P2P000000000000000000133",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "MR_LINE_QTY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Line Qty: RequiredQuantity, FirmQuantity and ForecastQuantity cannot be negative. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000134",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "MR_LINE_PRODUCT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Line Product: Product code must map to a valid product or be routed to controlled item-master onboarding. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000135",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "MR_CONSUMPTION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Consumption: Schedule consumption must follow configured customer, product, date-bucket and tolerance rules. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000136",
-    "ParentId": "P2P000000000000000000118",
-    "Name": "MR_UOM",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mr Uom: Demand UOM must convert to the product base UOM. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000137",
-    "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "MonthlyRequirementPlan",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Represents the production plan for a defined plant and planning period. It records the planning horizon, version, demand source, planning run and approval status, providing a controlled plan for converting customer demand into production targets."
-  },
-  {
-    "Id": "P2P000000000000000000138",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "ProductionPlanId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the monthly production plan and connects its planning parameters to the product-level production targets."
-  },
-  {
-    "Id": "P2P000000000000000000139",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the business reference used to identify, review and communicate a production plan."
-  },
-  {
-    "Id": "P2P000000000000000000140",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanMonth",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Identifies the month for which the production plan establishes output targets."
-  },
-  {
-    "Id": "P2P000000000000000000141",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanYear",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Identifies the year for which the production plan is prepared, supporting period-based planning and reporting."
-  },
-  {
-    "Id": "P2P000000000000000000142",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlantId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the manufacturing site responsible for the planned production, ensuring targets are assigned to the correct facility."
-  },
-  {
-    "Id": "P2P000000000000000000143",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanningRunDate",
+    "Id": "mxd6fte8zr0j0b2eim",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "CreatedDateTime",
     "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Records when the planning calculation was executed, allowing users to understand the data and assumptions behind the plan."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000144",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanVersion",
-    "PayanarssTypeId": "100000000000000000000000000000005",
+    "Id": "mxd6fte8wbf9eub38h7",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "UpdateBy",
+    "PayanarssTypeId": "mxcvlgytsk9wivbo1nq",
     "Attributes": [],
-    "Description": "Distinguishes revisions of a production plan so users can compare scenarios and identify the approved working version."
+    "Description": null
   },
   {
-    "Id": "P2P000000000000000000145",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanningHorizonStart",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Defines the first date covered by the production plan."
-  },
-  {
-    "Id": "P2P000000000000000000146",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanningHorizonEnd",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Defines the final date covered by the production plan."
-  },
-  {
-    "Id": "P2P000000000000000000147",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "DemandSource",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Identifies the demand inputs used to calculate production targets, such as sales orders, customer schedules or forecasts."
-  },
-  {
-    "Id": "P2P000000000000000000148",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PlanStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Shows whether the plan is being prepared, reviewed, approved, released or closed for production execution."
-  },
-  {
-    "Id": "P2P000000000000000000149",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "ApprovedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Identifies the person who authorized the production plan for operational use."
-  },
-  {
-    "Id": "P2P000000000000000000150",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "ApprovedDate",
+    "Id": "mxd6fte8gcgrlsz3m4p",
+    "ParentId": "mx8sb8l68mddtzno49",
+    "Name": "UpdateTime",
     "PayanarssTypeId": "100000000000000000000000000000012",
     "Attributes": [],
-    "Description": "Records when the production plan was approved, establishing when its targets became authorized for execution."
-  },
-  {
-    "Id": "P2P000000000000000000151",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PLAN_HORIZON",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Horizon: PlanningHorizonEnd must be on or after PlanningHorizonStart. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000152",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PLAN_VERSION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Version: A released plan must not be overwritten; revisions create a new PlanVersion. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000153",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PLAN_PLANT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Plant: Plant must be active and authorized for the selected products. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000154",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "PLAN_APPROVAL",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Approval: Only approved/released plans may generate material requirements or production orders, subject to configuration. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000155",
-    "ParentId": "P2P000000000000000000137",
-    "Name": "MonthlyRequirementPlanLine",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Defines the product-wise production quantities and target start and completion dates within a production plan. It links planned output to its originating demand and production line, enabling capacity review and execution tracking."
-  },
-  {
-    "Id": "P2P000000000000000000156",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductionPlanLineId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies an individual product target within the production plan for scheduling and execution tracking."
-  },
-  {
-    "Id": "P2P000000000000000000157",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductionPlanId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the monthly production plan and connects its planning parameters to the product-level production targets."
-  },
-  {
-    "Id": "P2P000000000000000000158",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "LineNumber",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Provides the sequence reference for an item in the RFQ, preserving the order shown in customer documents and discussions."
-  },
-  {
-    "Id": "P2P000000000000000000159",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the requested item to the product or service master when the customer request matches a catalog entry."
-  },
-  {
-    "Id": "P2P000000000000000000160",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Displays the recognized product reference used by sales, engineering, planning and purchasing to identify the requested item."
-  },
-  {
-    "Id": "P2P000000000000000000161",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the human-readable name of the requested product or service for quotation preparation and customer communication."
-  },
-  {
-    "Id": "P2P000000000000000000162",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "PlannedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the quantity of the product targeted for production during the plan period."
-  },
-  {
-    "Id": "P2P000000000000000000163",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "UOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the unit in which the requested quantity is expressed so pricing, conversion and fulfilment use a consistent measurement."
-  },
-  {
-    "Id": "P2P000000000000000000164",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "RequiredStartDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Specifies when production of the planned quantity should begin to meet the required completion and delivery dates."
-  },
-  {
-    "Id": "P2P000000000000000000165",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "RequiredCompletionDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Specifies the target date by which the planned production quantity should be completed."
-  },
-  {
-    "Id": "P2P000000000000000000166",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "ProductionLineId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the manufacturing line or work centre expected to produce the planned item."
-  },
-  {
-    "Id": "P2P000000000000000000167",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "DemandReferenceType",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Classifies the originating demand record, such as a sales order or monthly customer requirement, for traceability."
-  },
-  {
-    "Id": "P2P000000000000000000168",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "DemandReferenceId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Stores the identifier of the originating demand record so the production target can be traced to the customer need."
-  },
-  {
-    "Id": "P2P000000000000000000169",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "FirmPlannedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the portion of the production target committed to firm demand rather than forecast or speculative demand."
-  },
-  {
-    "Id": "P2P000000000000000000170",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "Remarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures additional commercial context, clarifications and internal notes that are not represented by the structured RFQ fields."
-  },
-  {
-    "Id": "P2P000000000000000000171",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "PLAN_LINE_QTY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Line Qty: PlannedQuantity must be non-negative and respect product/UOM precision. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000172",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "PLAN_LINE_DATES",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Line Dates: Completion date cannot precede start date; dates outside horizon require an authorized exception. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000173",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "PLAN_DEMAND_TRACE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Demand Trace: Where demand pegging is enabled, each firm planned quantity must retain its source demand reference. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000174",
-    "ParentId": "P2P000000000000000000155",
-    "Name": "PLAN_CAPACITY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Plan Capacity: Planned quantities must be checked against available capacity where finite-capacity planning is enabled. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000175",
-    "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "MaterialMaster",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Maintains the business and planning attributes of each material used, purchased, stocked or produced by the organization. It provides a consistent material identity, units of measure, purchasing and inventory controls, replenishment parameters, tracking requirements and supplier preference for downstream transactions."
-  },
-  {
-    "Id": "P2P000000000000000000176",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the material master record used in purchasing, inventory, production and planning transactions."
-  },
-  {
-    "Id": "P2P000000000000000000177",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the operational code used by employees and systems to search for and reference the material."
-  },
-  {
-    "Id": "P2P000000000000000000178",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the standard business name by which the material is recognized across purchasing, stores and production."
-  },
-  {
-    "Id": "P2P000000000000000000179",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialDescription",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Explains the material's specification, grade, dimensions, composition or intended use to help users select the correct item."
-  },
-  {
-    "Id": "P2P000000000000000000180",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialCategoryId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Groups the material into a business category for purchasing policy, inventory analysis and reporting."
-  },
-  {
-    "Id": "P2P000000000000000000181",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialType",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Classifies the material according to its business role, such as raw material, component, finished good, consumable or service."
-  },
-  {
-    "Id": "P2P000000000000000000182",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "BaseUOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Defines the standard inventory and planning unit used to maintain and compare material quantities."
-  },
-  {
-    "Id": "P2P000000000000000000183",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "PurchaseUOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Defines the unit in which suppliers normally quote or deliver the material, supporting conversion to the base inventory unit."
-  },
-  {
-    "Id": "P2P000000000000000000184",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "IsPurchaseEnabled",
-    "PayanarssTypeId": "100000000000000000000000000000004",
-    "Attributes": [],
-    "Description": "Indicates whether the material is currently eligible to be requested and procured through purchasing activities."
-  },
-  {
-    "Id": "P2P000000000000000000185",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "IsInventoryTracked",
-    "PayanarssTypeId": "100000000000000000000000000000004",
-    "Attributes": [],
-    "Description": "Indicates whether on-hand balances and stock movements are maintained for the material."
-  },
-  {
-    "Id": "P2P000000000000000000186",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "IsBatchTracked",
-    "PayanarssTypeId": "100000000000000000000000000000004",
-    "Attributes": [],
-    "Description": "Indicates whether the material must be traceable by production or supplier batch for quality, expiry or recall purposes."
-  },
-  {
-    "Id": "P2P000000000000000000187",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "IsSerialTracked",
-    "PayanarssTypeId": "100000000000000000000000000000004",
-    "Attributes": [],
-    "Description": "Indicates whether each individual unit must be tracked using a unique serial identity throughout its lifecycle."
-  },
-  {
-    "Id": "P2P000000000000000000188",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "ShelfLifeDays",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Defines the expected usable life of the material, supporting expiry monitoring and inventory rotation."
-  },
-  {
-    "Id": "P2P000000000000000000189",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MinimumOrderQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Defines the smallest quantity that should normally be ordered from a supplier for this material."
-  },
-  {
-    "Id": "P2P000000000000000000190",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "OrderMultiple",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Defines the permitted ordering increment, helping purchasing create quantities aligned with supplier pack or lot sizes."
-  },
-  {
-    "Id": "P2P000000000000000000191",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "LeadTimeDays",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Estimates the number of calendar or working days required between placing an order and receiving the material."
-  },
-  {
-    "Id": "P2P000000000000000000192",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "SafetyStockQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Defines the buffer quantity held to protect operations against demand variation or replenishment delays."
-  },
-  {
-    "Id": "P2P000000000000000000193",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "ReorderPointQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Defines the stock level at which replenishment should be considered to avoid shortages."
-  },
-  {
-    "Id": "P2P000000000000000000194",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "PreferredSupplierId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the supplier normally considered first when sourcing this material, subject to commercial and operational evaluation."
-  },
-  {
-    "Id": "P2P000000000000000000195",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MaterialStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Indicates whether the material is active for business use, under review, blocked or discontinued."
-  },
-  {
-    "Id": "P2P000000000000000000196",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "CreatedDate",
-    "PayanarssTypeId": "100000000000000000000000000000012",
-    "Attributes": [],
-    "Description": "Records when the RFQ entered the system, supporting audit history and turnaround-time reporting."
-  },
-  {
-    "Id": "P2P000000000000000000197",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_CODE_UNIQUE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Code Unique: MaterialCode must be unique within the configured company/item-numbering scope. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000198",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_UOM_CONVERSION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Uom Conversion: PurchaseUOMId must have an active conversion to BaseUOMId. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000199",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_TRACKING",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Tracking: Batch/serial tracking policy must be consistent across receipts, inventory and issues; both may be enabled only if supported. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000200",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_SHELF_LIFE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Shelf Life: ShelfLifeDays must be positive for expiry-controlled materials. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000201",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_PURCHASE_STATUS",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Purchase Status: Only active and purchase-enabled materials may be added to new purchase indents or POs. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000202",
-    "ParentId": "P2P000000000000000000175",
-    "Name": "MAT_ORDER_POLICY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Mat Order Policy: MinimumOrderQuantity and OrderMultiple must be enforced by procurement planning where configured. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000203",
-    "ParentId": "mx0aixhmr2w20kty7qd",
-    "Name": "PurchaseIndent",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Captures an internal request to procure materials or services for a department, plant, project or operational need. It records the business purpose, required date, priority, estimated value and approval progress, providing the basis for sourcing and purchase-order creation."
-  },
-  {
-    "Id": "P2P000000000000000000204",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "PurchaseIndentId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the internal purchase request and connects its business justification with the requested material lines."
-  },
-  {
-    "Id": "P2P000000000000000000205",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "IndentNumber",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the business reference used to track, approve and discuss the procurement request."
-  },
-  {
-    "Id": "P2P000000000000000000206",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "IndentDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Records when the procurement need was formally raised by the requesting department."
-  },
-  {
-    "Id": "P2P000000000000000000207",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "RequestedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Identifies the employee or user who raised the purchase indent and can clarify the underlying requirement."
-  },
-  {
-    "Id": "P2P000000000000000000208",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "DepartmentId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the department accountable for the procurement request and its budget or cost responsibility."
-  },
-  {
-    "Id": "P2P000000000000000000209",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "PlantId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the manufacturing site responsible for the planned production, ensuring targets are assigned to the correct facility."
-  },
-  {
-    "Id": "P2P000000000000000000210",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "RequiredByDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Specifies when the requested material or service is needed by the business, guiding sourcing and delivery priorities."
-  },
-  {
-    "Id": "P2P000000000000000000211",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "IndentType",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Classifies the procurement request, for example routine replenishment, project purchase, production requirement or emergency need."
-  },
-  {
-    "Id": "P2P000000000000000000212",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "Priority",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Communicates the business urgency of the request so procurement can sequence sourcing activities appropriately."
-  },
-  {
-    "Id": "P2P000000000000000000213",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "Purpose",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Explains the operational, production, maintenance, project or other business reason for requesting the purchase."
-  },
-  {
-    "Id": "P2P000000000000000000214",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "ProjectId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the procurement requirement to the project that consumes or funds the requested materials or services."
-  },
-  {
-    "Id": "P2P000000000000000000215",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "CurrencyCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Defines the currency in which requested prices and the resulting quotation or order values are expressed."
-  },
-  {
-    "Id": "P2P000000000000000000216",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "EstimatedTotalAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Provides the expected overall value of the indent for budget review, approval routing and procurement planning."
-  },
-  {
-    "Id": "P2P000000000000000000217",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "IndentStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Shows the current approval and procurement stage of the request, such as draft, submitted, approved, rejected, converted or cancelled."
-  },
-  {
-    "Id": "P2P000000000000000000218",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "ApprovalWorkflowId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "References the approval route applicable to the indent based on business policy, value, department or purchase category."
-  },
-  {
-    "Id": "P2P000000000000000000219",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "SubmittedBy",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Identifies the user who formally submitted the indent into the approval process."
-  },
-  {
-    "Id": "P2P000000000000000000220",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "SubmittedDate",
-    "PayanarssTypeId": "100000000000000000000000000000012",
-    "Attributes": [],
-    "Description": "Records when the indent was submitted for review, supporting approval turnaround tracking."
-  },
-  {
-    "Id": "P2P000000000000000000221",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "Remarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures additional commercial context, clarifications and internal notes that are not represented by the structured RFQ fields."
-  },
-  {
-    "Id": "P2P000000000000000000222",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_NUMBER_UNIQUE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Number Unique: IndentNumber must be unique within its numbering scope. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000223",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_REQUIRED_DATE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Required Date: RequiredByDate must be on or after IndentDate unless an authorized exception is recorded. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000224",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_MATERIAL_ACTIVE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Material Active: Every material line must reference an active, purchase-enabled material. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000225",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_QTY_POSITIVE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Qty Positive: Requested quantities must be greater than zero and comply with UOM precision. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000226",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_STOCK_CHECK",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Stock Check: Available stock, reservations, open purchase orders, open indents and expected receipts must be considered before approving new demand. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000227",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_DUPLICATE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Duplicate: Potential duplicate active indent lines for the same material, plant, required date and purpose must be flagged; hard blocking is configurable. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000228",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_APPROVAL_LIMIT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Approval Limit: Approval routing must use configurable amount, department, project, priority and material-category thresholds. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000229",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_CANCEL",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Cancel: Cancelled or rejected indents must not generate purchase orders. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000230",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "INDENT_AMENDMENT_AUDIT",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Amendment Audit: Changes after submission/approval must trigger reapproval where material fields change and must preserve revision history. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000231",
-    "ParentId": "P2P000000000000000000203",
-    "Name": "PurchaseIndentLine",
-    "PayanarssTypeId": "100000000000000000000000000000027",
-    "Attributes": [],
-    "Description": "Specifies each material requested in a purchase indent, including the required quantity, unit of measure, stock and open-order position, net requirement, target date, suggested supplier and estimated cost. It helps purchasing validate the actual procurement need before sourcing."
-  },
-  {
-    "Id": "P2P000000000000000000232",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "PurchaseIndentLineId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies an individual requested material within the purchase indent for sourcing and follow-up."
-  },
-  {
-    "Id": "P2P000000000000000000233",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "PurchaseIndentId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the internal purchase request and connects its business justification with the requested material lines."
-  },
-  {
-    "Id": "P2P000000000000000000234",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "LineNumber",
-    "PayanarssTypeId": "100000000000000000000000000000005",
-    "Attributes": [],
-    "Description": "Provides the sequence reference for an item in the RFQ, preserving the order shown in customer documents and discussions."
-  },
-  {
-    "Id": "P2P000000000000000000235",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "MaterialId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the material master record used in purchasing, inventory, production and planning transactions."
-  },
-  {
-    "Id": "P2P000000000000000000236",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "MaterialCode",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the operational code used by employees and systems to search for and reference the material."
-  },
-  {
-    "Id": "P2P000000000000000000237",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "MaterialName",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Provides the standard business name by which the material is recognized across purchasing, stores and production."
-  },
-  {
-    "Id": "P2P000000000000000000238",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "RequestedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records how many units the customer is asking the business to quote, forming the basis for pricing and supply feasibility."
-  },
-  {
-    "Id": "P2P000000000000000000239",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "UOMId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the unit in which the requested quantity is expressed so pricing, conversion and fulfilment use a consistent measurement."
-  },
-  {
-    "Id": "P2P000000000000000000240",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "BaseQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Stores the order quantity converted to the product's base unit, allowing inventory and planning quantities to be compared consistently."
-  },
-  {
-    "Id": "P2P000000000000000000241",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "AvailableStockQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Shows the usable on-hand quantity available to meet the requested need before creating additional procurement demand."
-  },
-  {
-    "Id": "P2P000000000000000000242",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "OpenPOQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Shows the quantity already ordered from suppliers but not yet received, helping avoid duplicate purchasing."
-  },
-  {
-    "Id": "P2P000000000000000000243",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "OpenIndentQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Shows quantities on other outstanding purchase requests for the same material that may already cover part of the requirement."
-  },
-  {
-    "Id": "P2P000000000000000000244",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "NetRequirementQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the additional quantity still needed after considering available stock and relevant open supply or requests."
-  },
-  {
-    "Id": "P2P000000000000000000245",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "RequiredByDate",
-    "PayanarssTypeId": "100000000000000000000000000000010",
-    "Attributes": [],
-    "Description": "Specifies when the requested material or service is needed by the business, guiding sourcing and delivery priorities."
-  },
-  {
-    "Id": "P2P000000000000000000246",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "SuggestedSupplierId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies a supplier suggested for the requested material based on sourcing history, approved vendor status or user recommendation."
-  },
-  {
-    "Id": "P2P000000000000000000247",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "EstimatedUnitRate",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Provides the expected cost per purchase unit for budgeting and comparison before a supplier quotation is finalized."
-  },
-  {
-    "Id": "P2P000000000000000000248",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "EstimatedLineAmount",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Represents the expected extended cost of the requested line based on its estimated quantity and unit rate."
-  },
-  {
-    "Id": "P2P000000000000000000249",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "PlantId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the manufacturing site responsible for the planned production, ensuring targets are assigned to the correct facility."
-  },
-  {
-    "Id": "P2P000000000000000000250",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "WarehouseId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Identifies the warehouse expected to supply or fulfil the ordered item, supporting stock allocation and dispatch planning."
-  },
-  {
-    "Id": "P2P000000000000000000251",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "ProjectId",
-    "PayanarssTypeId": "100000000000000000000000000000014",
-    "Attributes": [],
-    "Description": "Links the procurement requirement to the project that consumes or funds the requested materials or services."
-  },
-  {
-    "Id": "P2P000000000000000000252",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "LineStatus",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Indicates the procurement progress of the individual requested material, including pending, approved, ordered, partially fulfilled or closed."
-  },
-  {
-    "Id": "P2P000000000000000000253",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "OrderedQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Records the quantity the business has committed to supply for this order line."
-  },
-  {
-    "Id": "P2P000000000000000000254",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "CancelledQuantity",
-    "PayanarssTypeId": "100000000000000000000000000000007",
-    "Attributes": [],
-    "Description": "Tracks the portion of the requested quantity that has been withdrawn and should no longer be procured."
-  },
-  {
-    "Id": "P2P000000000000000000255",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "Remarks",
-    "PayanarssTypeId": "100000000000000000000000000000002",
-    "Attributes": [],
-    "Description": "Captures additional commercial context, clarifications and internal notes that are not represented by the structured RFQ fields."
-  },
-  {
-    "Id": "P2P000000000000000000256",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_MATERIAL",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Material: MaterialId must reference an active purchase-enabled material; non-catalog procurement requires an approved non-catalog process. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000257",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_QTY",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Qty: RequestedQuantity must be greater than zero and comply with UOM precision and material order policy. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000258",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_STOCK",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Stock: Net requirement must consider available stock, allocated stock, reservations, open POs, expected receipts and safety stock according to MRP policy. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000259",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_UOM",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Uom: UOM conversion must exist and BaseQuantity must reconcile to RequestedQuantity. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000260",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_PO_CONVERSION",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Po Conversion: PO conversion quantity across all linked POs must not exceed approved requested quantity plus authorized tolerance. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
-  },
-  {
-    "Id": "P2P000000000000000000261",
-    "ParentId": "P2P000000000000000000231",
-    "Name": "INDENT_LINE_DATE",
-    "PayanarssTypeId": "100000000000000000000000000000045",
-    "Attributes": [],
-    "Description": "Business control for Indent Line Date: RequiredByDate must be feasible against supplier lead time and procurement cycle time; exceptions require reason. This protects the integrity of the Purchase-to-Pay process and helps users make reliable operational and commercial decisions."
+    "Description": null
   }
 ]

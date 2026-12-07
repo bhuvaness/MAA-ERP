@@ -1,0 +1,5 @@
+python scripts/generate_payanarsstype_knowledge.py --input "E:\Bhu\CS\Phps\Practices\MAA-ERP\payanarsstype-designer\ai-knowledge\data\PayanarssTypeScript.json" --output "C:E:\Bhu\CS\Phps\Practices\MAA-ERP\payanarsstype-designer\ai-knowledge\output\PayanarssType_Knowledge.jsonl"
+
+python scripts/search_payanarsstype.py --query "Sales Order and its line items" --limit 50 --candidate-k 400
+
+npx tsx src/services/payanarssTypeFileServer.ts

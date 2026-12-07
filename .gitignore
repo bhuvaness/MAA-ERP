@@ -363,3 +363,7 @@ MigrationBackup/
 FodyWeavers.xsd
 /payanarsstype-designer/.env
 /payanarsstype-designer/docs/Anthropic Cre.txt
+
+.env
+.env.*
+!.env.example

@@ -7,6 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { toast } from "@/hooks/use-toast";
 import { v4 as uuidv4 } from "uuid";
+import { resolveInheritTarget } from "@/utils/inheritance";
 import { loadPayanarssTypes, embedTypes, EmbedProgress } from "@/services/pineconeService";
 
 // ============================================================================
@@ -26,6 +27,7 @@ interface TypeEditorProps {
     selectableTypes: PayanarssType[];
     getTypeName: (id: string) => string;
     onAddType: () => void;
+    onAddInheritedFields: (baseTypeId: string, derivedTypeId: string) => void;
     onEditType: (type: PayanarssType) => void;
     onDeleteType: (id: string) => void;
     onDeleteChildren: () => void;
@@ -247,6 +249,7 @@ export function TypeEditor({
     selectableTypes,
     getTypeName,
     onAddType,
+    onAddInheritedFields,
     onEditType,
     onDeleteType,
     onDeleteChildren,
@@ -902,9 +905,32 @@ export function TypeEditor({
                 <TypeSelectModal
                     isOpen={typeSelectOpen}
                     onClose={() => setTypeSelectOpen(false)}
-                    onSelect={(typeId) =>
-                        setEditing({ ...editing, payanarssTypeId: typeId })
-                    }
+                    onSelect={(typeId) => {
+                        setEditing((current) =>
+                            current
+                                ? { ...current, payanarssTypeId: typeId }
+                                : current
+                        );
+
+                        const selectedType = selectableTypes.find(
+                            (type) => type.Id === typeId
+                        );
+
+                        if (!selectedType) return;
+
+                        // When the row being edited sits under an "Inherit" node
+                        // (e.g. "Inherits" under BaseUser), every column of the
+                        // selected type is added to the table that owns that
+                        // Inherit node (BaseUser).
+                        const inheritingTable = resolveInheritTarget(
+                            parentType,
+                            selectableTypes
+                        );
+
+                        if (inheritingTable && inheritingTable.Id !== selectedType.Id) {
+                            onAddInheritedFields(selectedType.Id, inheritingTable.Id);
+                        }
+                    }}
                     types={selectableTypes}
                     currentTypeId={editing.payanarssTypeId}
                 />

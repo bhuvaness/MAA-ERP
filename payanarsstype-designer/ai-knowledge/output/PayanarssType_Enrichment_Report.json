@@ -1,0 +1,25 @@
+{
+  "source_file": "PayanarssTypeScript.json",
+  "source_record_count": 459,
+  "enriched_document_count": 459,
+  "unique_document_id_count": 459,
+  "duplicate_document_id_count": 0,
+  "direct_child_relationships_expected": 457,
+  "direct_child_relationships_included": 457,
+  "embedding_vector_count": 628,
+  "embedding_dimension": 384,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_tokens": 220,
+  "overlap_tokens": 30,
+  "parent_references_unresolved": [],
+  "payanarsstype_references_unresolved": [],
+  "other_unresolved_references": [],
+  "all_source_records_have_one_document": true,
+  "all_document_ids_unique": true,
+  "all_direct_children_included": true,
+  "all_relationships_resolved": true,
+  "outputs": {
+    "enriched_knowledge": "output\\PayanarssType_Enriched_Knowledge.jsonl",
+    "embeddings": "output\\PayanarssType_Embeddings.jsonl"
+  }
+}
